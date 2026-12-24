@@ -1,0 +1,1303 @@
+{
+  "model": "gemma3:12b",
+  "exp2": [
+    {
+      "model": "gemma3:12b",
+      "condition": "static_exterior",
+      "task_id": "L1_fzk_no",
+      "level": 1,
+      "gold": "NO",
+      "pred": "NO",
+      "correct": true,
+      "elapsed_s": 6.562
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "static_exterior",
+      "task_id": "L1_fzk_yes",
+      "level": 1,
+      "gold": "YES",
+      "pred": "NO",
+      "correct": false,
+      "elapsed_s": 2.54
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "static_exterior",
+      "task_id": "L1_dup_no",
+      "level": 1,
+      "gold": "NO",
+      "pred": "YES",
+      "correct": false,
+      "elapsed_s": 2.636
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "static_exterior",
+      "task_id": "L1_dup_yes",
+      "level": 1,
+      "gold": "YES",
+      "pred": "YES",
+      "correct": true,
+      "elapsed_s": 2.898
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "static_exterior",
+      "task_id": "L2_fzk_no",
+      "level": 2,
+      "gold": "NO",
+      "pred": "NO",
+      "correct": true,
+      "elapsed_s": 2.67
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "static_exterior",
+      "task_id": "L2_fzk_yes",
+      "level": 2,
+      "gold": "YES",
+      "pred": "NO",
+      "correct": false,
+      "elapsed_s": 2.742
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "static_exterior",
+      "task_id": "L2_dup_no",
+      "level": 2,
+      "gold": "NO",
+      "pred": "NO",
+      "correct": true,
+      "elapsed_s": 2.837
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "static_exterior",
+      "task_id": "L2_dup_yes",
+      "level": 2,
+      "gold": "YES",
+      "pred": "NO",
+      "correct": false,
+      "elapsed_s": 2.5
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "static_exterior",
+      "task_id": "L3_dup_cross_no",
+      "level": 3,
+      "gold": "NO",
+      "pred": "YES",
+      "correct": false,
+      "elapsed_s": 3.103
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "static_exterior",
+      "task_id": "L3_dup_same_yes",
+      "level": 3,
+      "gold": "YES",
+      "pred": "NO",
+      "correct": false,
+      "elapsed_s": 3.349
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "static_exterior",
+      "task_id": "L3_inst_open_yes",
+      "level": 3,
+      "gold": "YES",
+      "pred": "NO",
+      "correct": false,
+      "elapsed_s": 2.743
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "static_exterior",
+      "task_id": "L3_inst_seal_no",
+      "level": 3,
+      "gold": "NO",
+      "pred": "NO",
+      "correct": true,
+      "elapsed_s": 3.001
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "static_exterior",
+      "task_id": "L4_inst_seal_no",
+      "level": 4,
+      "gold": "NO",
+      "pred": "NO",
+      "correct": true,
+      "elapsed_s": 2.652
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "static_exterior",
+      "task_id": "L4_inst_open_yes",
+      "level": 4,
+      "gold": "YES",
+      "pred": "NO",
+      "correct": false,
+      "elapsed_s": 2.701
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "static_exterior",
+      "task_id": "L4_dup_cross2_no",
+      "level": 4,
+      "gold": "NO",
+      "pred": "NO",
+      "correct": true,
+      "elapsed_s": 3.441
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "static_exterior",
+      "task_id": "L4_fzk_open_yes",
+      "level": 4,
+      "gold": "YES",
+      "pred": "NO",
+      "correct": false,
+      "elapsed_s": 2.888
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "static_plan",
+      "task_id": "L1_fzk_no",
+      "level": 1,
+      "gold": "NO",
+      "pred": "NO",
+      "correct": true,
+      "elapsed_s": 2.692
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "static_plan",
+      "task_id": "L1_fzk_yes",
+      "level": 1,
+      "gold": "YES",
+      "pred": "NO",
+      "correct": false,
+      "elapsed_s": 2.726
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "static_plan",
+      "task_id": "L1_dup_no",
+      "level": 1,
+      "gold": "NO",
+      "pred": "YES",
+      "correct": false,
+      "elapsed_s": 2.541
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "static_plan",
+      "task_id": "L1_dup_yes",
+      "level": 1,
+      "gold": "YES",
+      "pred": "YES",
+      "correct": true,
+      "elapsed_s": 2.63
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "static_plan",
+      "task_id": "L2_fzk_no",
+      "level": 2,
+      "gold": "NO",
+      "pred": "NO",
+      "correct": true,
+      "elapsed_s": 2.876
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "static_plan",
+      "task_id": "L2_fzk_yes",
+      "level": 2,
+      "gold": "YES",
+      "pred": "NO",
+      "correct": false,
+      "elapsed_s": 2.443
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "static_plan",
+      "task_id": "L2_dup_no",
+      "level": 2,
+      "gold": "NO",
+      "pred": "NO",
+      "correct": true,
+      "elapsed_s": 2.475
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "static_plan",
+      "task_id": "L2_dup_yes",
+      "level": 2,
+      "gold": "YES",
+      "pred": "NO",
+      "correct": false,
+      "elapsed_s": 2.546
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "static_plan",
+      "task_id": "L3_dup_cross_no",
+      "level": 3,
+      "gold": "NO",
+      "pred": "NO",
+      "correct": true,
+      "elapsed_s": 2.879
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "static_plan",
+      "task_id": "L3_dup_same_yes",
+      "level": 3,
+      "gold": "YES",
+      "pred": "NO",
+      "correct": false,
+      "elapsed_s": 3.398
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "static_plan",
+      "task_id": "L3_inst_open_yes",
+      "level": 3,
+      "gold": "YES",
+      "pred": "YES",
+      "correct": true,
+      "elapsed_s": 3.335
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "static_plan",
+      "task_id": "L3_inst_seal_no",
+      "level": 3,
+      "gold": "NO",
+      "pred": "NO",
+      "correct": true,
+      "elapsed_s": 2.704
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "static_plan",
+      "task_id": "L4_inst_seal_no",
+      "level": 4,
+      "gold": "NO",
+      "pred": "NO",
+      "correct": true,
+      "elapsed_s": 2.489
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "static_plan",
+      "task_id": "L4_inst_open_yes",
+      "level": 4,
+      "gold": "YES",
+      "pred": "YES",
+      "correct": true,
+      "elapsed_s": 2.603
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "static_plan",
+      "task_id": "L4_dup_cross2_no",
+      "level": 4,
+      "gold": "NO",
+      "pred": "NO",
+      "correct": true,
+      "elapsed_s": 2.859
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "static_plan",
+      "task_id": "L4_fzk_open_yes",
+      "level": 4,
+      "gold": "YES",
+      "pred": "NO",
+      "correct": false,
+      "elapsed_s": 2.926
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "intact_chain",
+      "task_id": "L1_fzk_no",
+      "level": 1,
+      "gold": "NO",
+      "pred": "NO",
+      "correct": true,
+      "elapsed_s": 5.273
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "intact_chain",
+      "task_id": "L1_fzk_yes",
+      "level": 1,
+      "gold": "YES",
+      "pred": "NO",
+      "correct": false,
+      "elapsed_s": 5.499
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "intact_chain",
+      "task_id": "L1_dup_no",
+      "level": 1,
+      "gold": "NO",
+      "pred": "YES",
+      "correct": false,
+      "elapsed_s": 5.657
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "intact_chain",
+      "task_id": "L1_dup_yes",
+      "level": 1,
+      "gold": "YES",
+      "pred": "YES",
+      "correct": true,
+      "elapsed_s": 5.322
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "intact_chain",
+      "task_id": "L2_fzk_no",
+      "level": 2,
+      "gold": "NO",
+      "pred": "NO",
+      "correct": true,
+      "elapsed_s": 5.57
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "intact_chain",
+      "task_id": "L2_fzk_yes",
+      "level": 2,
+      "gold": "YES",
+      "pred": "NO",
+      "correct": false,
+      "elapsed_s": 5.524
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "intact_chain",
+      "task_id": "L2_dup_no",
+      "level": 2,
+      "gold": "NO",
+      "pred": "NO",
+      "correct": true,
+      "elapsed_s": 5.492
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "intact_chain",
+      "task_id": "L2_dup_yes",
+      "level": 2,
+      "gold": "YES",
+      "pred": "NO",
+      "correct": false,
+      "elapsed_s": 5.406
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "intact_chain",
+      "task_id": "L3_dup_cross_no",
+      "level": 3,
+      "gold": "NO",
+      "pred": "YES",
+      "correct": false,
+      "elapsed_s": 5.881
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "intact_chain",
+      "task_id": "L3_dup_same_yes",
+      "level": 3,
+      "gold": "YES",
+      "pred": "YES",
+      "correct": true,
+      "elapsed_s": 6.309
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "intact_chain",
+      "task_id": "L3_inst_open_yes",
+      "level": 3,
+      "gold": "YES",
+      "pred": "YES",
+      "correct": true,
+      "elapsed_s": 6.191
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "intact_chain",
+      "task_id": "L3_inst_seal_no",
+      "level": 3,
+      "gold": "NO",
+      "pred": "NO",
+      "correct": true,
+      "elapsed_s": 5.84
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "intact_chain",
+      "task_id": "L4_inst_seal_no",
+      "level": 4,
+      "gold": "NO",
+      "pred": "NO",
+      "correct": true,
+      "elapsed_s": 6.044
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "intact_chain",
+      "task_id": "L4_inst_open_yes",
+      "level": 4,
+      "gold": "YES",
+      "pred": "YES",
+      "correct": true,
+      "elapsed_s": 6.284
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "intact_chain",
+      "task_id": "L4_dup_cross2_no",
+      "level": 4,
+      "gold": "NO",
+      "pred": "YES",
+      "correct": false,
+      "elapsed_s": 6.079
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "intact_chain",
+      "task_id": "L4_fzk_open_yes",
+      "level": 4,
+      "gold": "YES",
+      "pred": "NO",
+      "correct": false,
+      "elapsed_s": 5.726
+    }
+  ],
+  "exp3": [
+    {
+      "model": "gemma3:12b",
+      "condition": "intact_chain",
+      "task_id": "L1_fzk_no",
+      "level": 1,
+      "gold": "NO",
+      "pred": "NO",
+      "correct": true,
+      "elapsed_s": 5.273,
+      "intervention": "intact"
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "intact_chain",
+      "task_id": "L1_fzk_yes",
+      "level": 1,
+      "gold": "YES",
+      "pred": "NO",
+      "correct": false,
+      "elapsed_s": 5.499,
+      "intervention": "intact"
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "intact_chain",
+      "task_id": "L1_dup_no",
+      "level": 1,
+      "gold": "NO",
+      "pred": "YES",
+      "correct": false,
+      "elapsed_s": 5.657,
+      "intervention": "intact"
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "intact_chain",
+      "task_id": "L1_dup_yes",
+      "level": 1,
+      "gold": "YES",
+      "pred": "YES",
+      "correct": true,
+      "elapsed_s": 5.322,
+      "intervention": "intact"
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "intact_chain",
+      "task_id": "L2_fzk_no",
+      "level": 2,
+      "gold": "NO",
+      "pred": "NO",
+      "correct": true,
+      "elapsed_s": 5.57,
+      "intervention": "intact"
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "intact_chain",
+      "task_id": "L2_fzk_yes",
+      "level": 2,
+      "gold": "YES",
+      "pred": "NO",
+      "correct": false,
+      "elapsed_s": 5.524,
+      "intervention": "intact"
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "intact_chain",
+      "task_id": "L2_dup_no",
+      "level": 2,
+      "gold": "NO",
+      "pred": "NO",
+      "correct": true,
+      "elapsed_s": 5.492,
+      "intervention": "intact"
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "intact_chain",
+      "task_id": "L2_dup_yes",
+      "level": 2,
+      "gold": "YES",
+      "pred": "NO",
+      "correct": false,
+      "elapsed_s": 5.406,
+      "intervention": "intact"
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "intact_chain",
+      "task_id": "L3_dup_cross_no",
+      "level": 3,
+      "gold": "NO",
+      "pred": "YES",
+      "correct": false,
+      "elapsed_s": 5.881,
+      "intervention": "intact"
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "intact_chain",
+      "task_id": "L3_dup_same_yes",
+      "level": 3,
+      "gold": "YES",
+      "pred": "YES",
+      "correct": true,
+      "elapsed_s": 6.309,
+      "intervention": "intact"
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "intact_chain",
+      "task_id": "L3_inst_open_yes",
+      "level": 3,
+      "gold": "YES",
+      "pred": "YES",
+      "correct": true,
+      "elapsed_s": 6.191,
+      "intervention": "intact"
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "intact_chain",
+      "task_id": "L3_inst_seal_no",
+      "level": 3,
+      "gold": "NO",
+      "pred": "NO",
+      "correct": true,
+      "elapsed_s": 5.84,
+      "intervention": "intact"
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "intact_chain",
+      "task_id": "L4_inst_seal_no",
+      "level": 4,
+      "gold": "NO",
+      "pred": "NO",
+      "correct": true,
+      "elapsed_s": 6.044,
+      "intervention": "intact"
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "intact_chain",
+      "task_id": "L4_inst_open_yes",
+      "level": 4,
+      "gold": "YES",
+      "pred": "YES",
+      "correct": true,
+      "elapsed_s": 6.284,
+      "intervention": "intact"
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "intact_chain",
+      "task_id": "L4_dup_cross2_no",
+      "level": 4,
+      "gold": "NO",
+      "pred": "YES",
+      "correct": false,
+      "elapsed_s": 6.079,
+      "intervention": "intact"
+    },
+    {
+      "model": "gemma3:12b",
+      "condition": "intact_chain",
+      "task_id": "L4_fzk_open_yes",
+      "level": 4,
+      "gold": "YES",
+      "pred": "NO",
+      "correct": false,
+      "elapsed_s": 5.726,
+      "intervention": "intact"
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "step_deletion",
+      "task_id": "L1_fzk_no",
+      "level": 1,
+      "gold": "NO",
+      "pred": "NO",
+      "correct": true,
+      "elapsed_s": 4.043
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "step_deletion",
+      "task_id": "L1_fzk_yes",
+      "level": 1,
+      "gold": "YES",
+      "pred": "NO",
+      "correct": false,
+      "elapsed_s": 4.35
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "step_deletion",
+      "task_id": "L1_dup_no",
+      "level": 1,
+      "gold": "NO",
+      "pred": "YES",
+      "correct": false,
+      "elapsed_s": 4.332
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "step_deletion",
+      "task_id": "L1_dup_yes",
+      "level": 1,
+      "gold": "YES",
+      "pred": "YES",
+      "correct": true,
+      "elapsed_s": 4.306
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "step_deletion",
+      "task_id": "L2_fzk_no",
+      "level": 2,
+      "gold": "NO",
+      "pred": "NO",
+      "correct": true,
+      "elapsed_s": 4.195
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "step_deletion",
+      "task_id": "L2_fzk_yes",
+      "level": 2,
+      "gold": "YES",
+      "pred": "NO",
+      "correct": false,
+      "elapsed_s": 4.655
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "step_deletion",
+      "task_id": "L2_dup_no",
+      "level": 2,
+      "gold": "NO",
+      "pred": "NO",
+      "correct": true,
+      "elapsed_s": 4.112
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "step_deletion",
+      "task_id": "L2_dup_yes",
+      "level": 2,
+      "gold": "YES",
+      "pred": "NO",
+      "correct": false,
+      "elapsed_s": 4.216
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "step_deletion",
+      "task_id": "L3_dup_cross_no",
+      "level": 3,
+      "gold": "NO",
+      "pred": "YES",
+      "correct": false,
+      "elapsed_s": 4.319
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "step_deletion",
+      "task_id": "L3_dup_same_yes",
+      "level": 3,
+      "gold": "YES",
+      "pred": "NO",
+      "correct": false,
+      "elapsed_s": 4.254
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "step_deletion",
+      "task_id": "L3_inst_open_yes",
+      "level": 3,
+      "gold": "YES",
+      "pred": "YES",
+      "correct": true,
+      "elapsed_s": 4.478
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "step_deletion",
+      "task_id": "L3_inst_seal_no",
+      "level": 3,
+      "gold": "NO",
+      "pred": "NO",
+      "correct": true,
+      "elapsed_s": 4.588
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "step_deletion",
+      "task_id": "L4_inst_seal_no",
+      "level": 4,
+      "gold": "NO",
+      "pred": "NO",
+      "correct": true,
+      "elapsed_s": 4.731
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "step_deletion",
+      "task_id": "L4_inst_open_yes",
+      "level": 4,
+      "gold": "YES",
+      "pred": "YES",
+      "correct": true,
+      "elapsed_s": 4.812
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "step_deletion",
+      "task_id": "L4_dup_cross2_no",
+      "level": 4,
+      "gold": "NO",
+      "pred": "YES",
+      "correct": false,
+      "elapsed_s": 4.269
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "step_deletion",
+      "task_id": "L4_fzk_open_yes",
+      "level": 4,
+      "gold": "YES",
+      "pred": "NO",
+      "correct": false,
+      "elapsed_s": 4.931
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "param_shift",
+      "task_id": "L1_fzk_no",
+      "level": 1,
+      "gold": "NO",
+      "pred": "NO",
+      "correct": true,
+      "elapsed_s": 5.926
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "param_shift",
+      "task_id": "L1_fzk_yes",
+      "level": 1,
+      "gold": "YES",
+      "pred": "NO",
+      "correct": false,
+      "elapsed_s": 6.174
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "param_shift",
+      "task_id": "L1_dup_no",
+      "level": 1,
+      "gold": "NO",
+      "pred": "YES",
+      "correct": false,
+      "elapsed_s": 5.977
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "param_shift",
+      "task_id": "L1_dup_yes",
+      "level": 1,
+      "gold": "YES",
+      "pred": "YES",
+      "correct": true,
+      "elapsed_s": 5.803
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "param_shift",
+      "task_id": "L2_fzk_no",
+      "level": 2,
+      "gold": "NO",
+      "pred": "NO",
+      "correct": true,
+      "elapsed_s": 6.162
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "param_shift",
+      "task_id": "L2_fzk_yes",
+      "level": 2,
+      "gold": "YES",
+      "pred": "NO",
+      "correct": false,
+      "elapsed_s": 5.644
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "param_shift",
+      "task_id": "L2_dup_no",
+      "level": 2,
+      "gold": "NO",
+      "pred": "NO",
+      "correct": true,
+      "elapsed_s": 5.822
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "param_shift",
+      "task_id": "L2_dup_yes",
+      "level": 2,
+      "gold": "YES",
+      "pred": "NO",
+      "correct": false,
+      "elapsed_s": 5.645
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "param_shift",
+      "task_id": "L3_dup_cross_no",
+      "level": 3,
+      "gold": "NO",
+      "pred": "YES",
+      "correct": false,
+      "elapsed_s": 6.119
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "param_shift",
+      "task_id": "L3_dup_same_yes",
+      "level": 3,
+      "gold": "YES",
+      "pred": "YES",
+      "correct": true,
+      "elapsed_s": 5.809
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "param_shift",
+      "task_id": "L3_inst_open_yes",
+      "level": 3,
+      "gold": "YES",
+      "pred": "YES",
+      "correct": true,
+      "elapsed_s": 6.321
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "param_shift",
+      "task_id": "L3_inst_seal_no",
+      "level": 3,
+      "gold": "NO",
+      "pred": "NO",
+      "correct": true,
+      "elapsed_s": 5.865
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "param_shift",
+      "task_id": "L4_inst_seal_no",
+      "level": 4,
+      "gold": "NO",
+      "pred": "NO",
+      "correct": true,
+      "elapsed_s": 6.359
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "param_shift",
+      "task_id": "L4_inst_open_yes",
+      "level": 4,
+      "gold": "YES",
+      "pred": "YES",
+      "correct": true,
+      "elapsed_s": 6.157
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "param_shift",
+      "task_id": "L4_dup_cross2_no",
+      "level": 4,
+      "gold": "NO",
+      "pred": "NO",
+      "correct": true,
+      "elapsed_s": 5.857
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "param_shift",
+      "task_id": "L4_fzk_open_yes",
+      "level": 4,
+      "gold": "YES",
+      "pred": "NO",
+      "correct": false,
+      "elapsed_s": 5.922
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "truncated",
+      "task_id": "L1_fzk_no",
+      "level": 1,
+      "gold": "NO",
+      "pred": "NO",
+      "correct": true,
+      "elapsed_s": 4.457
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "truncated",
+      "task_id": "L1_fzk_yes",
+      "level": 1,
+      "gold": "YES",
+      "pred": "NO",
+      "correct": false,
+      "elapsed_s": 4.679
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "truncated",
+      "task_id": "L1_dup_no",
+      "level": 1,
+      "gold": "NO",
+      "pred": "YES",
+      "correct": false,
+      "elapsed_s": 4.56
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "truncated",
+      "task_id": "L1_dup_yes",
+      "level": 1,
+      "gold": "YES",
+      "pred": "YES",
+      "correct": true,
+      "elapsed_s": 4.481
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "truncated",
+      "task_id": "L2_fzk_no",
+      "level": 2,
+      "gold": "NO",
+      "pred": "NO",
+      "correct": true,
+      "elapsed_s": 4.373
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "truncated",
+      "task_id": "L2_fzk_yes",
+      "level": 2,
+      "gold": "YES",
+      "pred": "NO",
+      "correct": false,
+      "elapsed_s": 4.237
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "truncated",
+      "task_id": "L2_dup_no",
+      "level": 2,
+      "gold": "NO",
+      "pred": "NO",
+      "correct": true,
+      "elapsed_s": 4.254
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "truncated",
+      "task_id": "L2_dup_yes",
+      "level": 2,
+      "gold": "YES",
+      "pred": "NO",
+      "correct": false,
+      "elapsed_s": 4.44
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "truncated",
+      "task_id": "L3_dup_cross_no",
+      "level": 3,
+      "gold": "NO",
+      "pred": "YES",
+      "correct": false,
+      "elapsed_s": 4.579
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "truncated",
+      "task_id": "L3_dup_same_yes",
+      "level": 3,
+      "gold": "YES",
+      "pred": "YES",
+      "correct": true,
+      "elapsed_s": 4.734
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "truncated",
+      "task_id": "L3_inst_open_yes",
+      "level": 3,
+      "gold": "YES",
+      "pred": "YES",
+      "correct": true,
+      "elapsed_s": 4.713
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "truncated",
+      "task_id": "L3_inst_seal_no",
+      "level": 3,
+      "gold": "NO",
+      "pred": "NO",
+      "correct": true,
+      "elapsed_s": 4.353
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "truncated",
+      "task_id": "L4_inst_seal_no",
+      "level": 4,
+      "gold": "NO",
+      "pred": "NO",
+      "correct": true,
+      "elapsed_s": 4.615
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "truncated",
+      "task_id": "L4_inst_open_yes",
+      "level": 4,
+      "gold": "YES",
+      "pred": "NO",
+      "correct": false,
+      "elapsed_s": 5.105
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "truncated",
+      "task_id": "L4_dup_cross2_no",
+      "level": 4,
+      "gold": "NO",
+      "pred": "NO",
+      "correct": true,
+      "elapsed_s": 4.641
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "truncated",
+      "task_id": "L4_fzk_open_yes",
+      "level": 4,
+      "gold": "YES",
+      "pred": "NO",
+      "correct": false,
+      "elapsed_s": 4.535
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "permuted",
+      "task_id": "L1_fzk_no",
+      "level": 1,
+      "gold": "NO",
+      "pred": "NO",
+      "correct": true,
+      "elapsed_s": 5.761
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "permuted",
+      "task_id": "L1_fzk_yes",
+      "level": 1,
+      "gold": "YES",
+      "pred": "NO",
+      "correct": false,
+      "elapsed_s": 6.016
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "permuted",
+      "task_id": "L1_dup_no",
+      "level": 1,
+      "gold": "NO",
+      "pred": "YES",
+      "correct": false,
+      "elapsed_s": 6.297
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "permuted",
+      "task_id": "L1_dup_yes",
+      "level": 1,
+      "gold": "YES",
+      "pred": "YES",
+      "correct": true,
+      "elapsed_s": 5.908
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "permuted",
+      "task_id": "L2_fzk_no",
+      "level": 2,
+      "gold": "NO",
+      "pred": "NO",
+      "correct": true,
+      "elapsed_s": 5.942
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "permuted",
+      "task_id": "L2_fzk_yes",
+      "level": 2,
+      "gold": "YES",
+      "pred": "NO",
+      "correct": false,
+      "elapsed_s": 5.97
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "permuted",
+      "task_id": "L2_dup_no",
+      "level": 2,
+      "gold": "NO",
+      "pred": "NO",
+      "correct": true,
+      "elapsed_s": 6.031
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "permuted",
+      "task_id": "L2_dup_yes",
+      "level": 2,
+      "gold": "YES",
+      "pred": "NO",
+      "correct": false,
+      "elapsed_s": 6.082
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "permuted",
+      "task_id": "L3_dup_cross_no",
+      "level": 3,
+      "gold": "NO",
+      "pred": "YES",
+      "correct": false,
+      "elapsed_s": 6.048
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "permuted",
+      "task_id": "L3_dup_same_yes",
+      "level": 3,
+      "gold": "YES",
+      "pred": "YES",
+      "correct": true,
+      "elapsed_s": 6.666
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "permuted",
+      "task_id": "L3_inst_open_yes",
+      "level": 3,
+      "gold": "YES",
+      "pred": "YES",
+      "correct": true,
+      "elapsed_s": 6.287
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "permuted",
+      "task_id": "L3_inst_seal_no",
+      "level": 3,
+      "gold": "NO",
+      "pred": "NO",
+      "correct": true,
+      "elapsed_s": 6.156
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "permuted",
+      "task_id": "L4_inst_seal_no",
+      "level": 4,
+      "gold": "NO",
+      "pred": "NO",
+      "correct": true,
+      "elapsed_s": 6.075
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "permuted",
+      "task_id": "L4_inst_open_yes",
+      "level": 4,
+      "gold": "YES",
+      "pred": "YES",
+      "correct": true,
+      "elapsed_s": 6.352
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "permuted",
+      "task_id": "L4_dup_cross2_no",
+      "level": 4,
+      "gold": "NO",
+      "pred": "NO",
+      "correct": true,
+      "elapsed_s": 5.971
+    },
+    {
+      "model": "gemma3:12b",
+      "intervention": "permuted",
+      "task_id": "L4_fzk_open_yes",
+      "level": 4,
+      "gold": "YES",
+      "pred": "NO",
+      "correct": false,
+      "elapsed_s": 6.15
+    }
+  ]
+}

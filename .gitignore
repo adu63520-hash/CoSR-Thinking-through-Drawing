@@ -1,0 +1,26 @@
+# Keep manuscript & private drafts OUT of public repo
+submission_patterns/
+paper/
+0*.md
+cell-press-latex-template.zip
+
+# Python cache
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Raw intermediate PNG render dumps (regenerated deterministically by src/*.py)
+outputs/**/*.png
+outputs/mvp_demo/
+outputs/counterfactual_demo/
+outputs/cosr_suite/
+outputs/scaled_cosr/
+outputs/color_interference/
+outputs/faithfulness/
+outputs/ttd_experiments/renders/
+outputs/adaptive_ear/renders/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,267 @@
+{
+  "n_new": 32,
+  "plan_visible": 27,
+  "plan_acc_visible": 100.0,
+  "sec_visible": 22,
+  "sec_acc_visible": 100.0,
+  "both_visible": 30,
+  "both_acc_visible": 100.0,
+  "tasks": [
+    {
+      "id": "L1_off_open_no",
+      "level": 1,
+      "building": "office",
+      "gold": "NO",
+      "cm_plan": "NO",
+      "cm_sec": "?"
+    },
+    {
+      "id": "L1_off_seal_no",
+      "level": 1,
+      "building": "office",
+      "gold": "NO",
+      "cm_plan": "NO",
+      "cm_sec": "?"
+    },
+    {
+      "id": "L1_smi_cross_no1",
+      "level": 1,
+      "building": "smiley",
+      "gold": "NO",
+      "cm_plan": "NO",
+      "cm_sec": "NO"
+    },
+    {
+      "id": "L1_smi_cross_no2",
+      "level": 1,
+      "building": "smiley",
+      "gold": "NO",
+      "cm_plan": "NO",
+      "cm_sec": "NO"
+    },
+    {
+      "id": "L1_off_same_yes1",
+      "level": 1,
+      "building": "office",
+      "gold": "YES",
+      "cm_plan": "YES",
+      "cm_sec": "YES"
+    },
+    {
+      "id": "L1_off_same_yes2",
+      "level": 1,
+      "building": "office",
+      "gold": "YES",
+      "cm_plan": "YES",
+      "cm_sec": "YES"
+    },
+    {
+      "id": "L1_smi_same_yes1",
+      "level": 1,
+      "building": "smiley",
+      "gold": "YES",
+      "cm_plan": "YES",
+      "cm_sec": "YES"
+    },
+    {
+      "id": "L1_smi_same_yes2",
+      "level": 1,
+      "building": "smiley",
+      "gold": "YES",
+      "cm_plan": "YES",
+      "cm_sec": "YES"
+    },
+    {
+      "id": "L2_dup2_s_no2",
+      "level": 2,
+      "building": "duplex",
+      "gold": "NO",
+      "cm_plan": "NO",
+      "cm_sec": "NO"
+    },
+    {
+      "id": "L2_off2_s_no1",
+      "level": 2,
+      "building": "office",
+      "gold": "NO",
+      "cm_plan": "NO",
+      "cm_sec": "NO"
+    },
+    {
+      "id": "L2_inst2_s_no2",
+      "level": 2,
+      "building": "institute",
+      "gold": "NO",
+      "cm_plan": "NO",
+      "cm_sec": "?"
+    },
+    {
+      "id": "L2_smi2_o_no1",
+      "level": 2,
+      "building": "smiley",
+      "gold": "NO",
+      "cm_plan": "NO",
+      "cm_sec": "NO"
+    },
+    {
+      "id": "L2_dup2_s_yes2",
+      "level": 2,
+      "building": "duplex",
+      "gold": "YES",
+      "cm_plan": "YES",
+      "cm_sec": "YES"
+    },
+    {
+      "id": "L2_dup2_o_yes3",
+      "level": 2,
+      "building": "duplex",
+      "gold": "YES",
+      "cm_plan": "YES",
+      "cm_sec": "YES"
+    },
+    {
+      "id": "L2_off2_s_yes1",
+      "level": 2,
+      "building": "office",
+      "gold": "YES",
+      "cm_plan": "YES",
+      "cm_sec": "?"
+    },
+    {
+      "id": "L2_smi2_s_yes1",
+      "level": 2,
+      "building": "smiley",
+      "gold": "YES",
+      "cm_plan": "YES",
+      "cm_sec": "YES"
+    },
+    {
+      "id": "L3_dup_s_no",
+      "level": 3,
+      "building": "duplex",
+      "gold": "NO",
+      "cm_plan": "?",
+      "cm_sec": "NO"
+    },
+    {
+      "id": "L3_inst_s_no2",
+      "level": 3,
+      "building": "institute",
+      "gold": "NO",
+      "cm_plan": "?",
+      "cm_sec": "?"
+    },
+    {
+      "id": "L3_off_s_no",
+      "level": 3,
+      "building": "office",
+      "gold": "NO",
+      "cm_plan": "?",
+      "cm_sec": "NO"
+    },
+    {
+      "id": "L3_smi_s_no",
+      "level": 3,
+      "building": "smiley",
+      "gold": "NO",
+      "cm_plan": "?",
+      "cm_sec": "?"
+    },
+    {
+      "id": "L3_fzk_open_yes",
+      "level": 3,
+      "building": "fzk_haus",
+      "gold": "YES",
+      "cm_plan": "?",
+      "cm_sec": "YES"
+    },
+    {
+      "id": "L3_inst2_o_yes1",
+      "level": 3,
+      "building": "institute",
+      "gold": "YES",
+      "cm_plan": "YES",
+      "cm_sec": "YES"
+    },
+    {
+      "id": "L3_inst2_s_yes3",
+      "level": 3,
+      "building": "institute",
+      "gold": "YES",
+      "cm_plan": "YES",
+      "cm_sec": "?"
+    },
+    {
+      "id": "L3_off2_s_yes2",
+      "level": 3,
+      "building": "office",
+      "gold": "YES",
+      "cm_plan": "YES",
+      "cm_sec": "?"
+    },
+    {
+      "id": "L4_smi_cross_no3",
+      "level": 4,
+      "building": "smiley",
+      "gold": "NO",
+      "cm_plan": "NO",
+      "cm_sec": "NO"
+    },
+    {
+      "id": "L4_smi2_o_no2",
+      "level": 4,
+      "building": "smiley",
+      "gold": "NO",
+      "cm_plan": "NO",
+      "cm_sec": "NO"
+    },
+    {
+      "id": "L4_off2_o_no2",
+      "level": 4,
+      "building": "office",
+      "gold": "NO",
+      "cm_plan": "NO",
+      "cm_sec": "NO"
+    },
+    {
+      "id": "L4_inst2_s_no3",
+      "level": 4,
+      "building": "institute",
+      "gold": "NO",
+      "cm_plan": "NO",
+      "cm_sec": "NO"
+    },
+    {
+      "id": "L4_off2_o_yes3",
+      "level": 4,
+      "building": "office",
+      "gold": "YES",
+      "cm_plan": "YES",
+      "cm_sec": "?"
+    },
+    {
+      "id": "L4_inst2_o_yes2",
+      "level": 4,
+      "building": "institute",
+      "gold": "YES",
+      "cm_plan": "YES",
+      "cm_sec": "?"
+    },
+    {
+      "id": "L4_smi2_s_yes2",
+      "level": 4,
+      "building": "smiley",
+      "gold": "YES",
+      "cm_plan": "YES",
+      "cm_sec": "YES"
+    },
+    {
+      "id": "L4_smi2_s_yes3",
+      "level": 4,
+      "building": "smiley",
+      "gold": "YES",
+      "cm_plan": "YES",
+      "cm_sec": "YES"
+    }
+  ]
+}

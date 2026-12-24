@@ -1,0 +1,3038 @@
+[
+  {
+    "run_name": "sc_fzk_vert_no",
+    "model": "qwen2.5vl:32b",
+    "mode": "view_only",
+    "question": "Point A is at (x=9.8, y=5.2, z=1.45 m) and Point B is directly above it at (x=9.8, y=5.2, z=4.20 m). Under sealed doors, is there a direct vertical opening connecting A and B without crossing a solid floor slab? Answer YES or NO.",
+    "gold": "NO",
+    "pred": "YES",
+    "correct": false,
+    "num_tool_steps": 2,
+    "total_elapsed_s": 61.32,
+    "final_reason": "The section view in Step 2 shows a direct vertical opening connecting points A and B without crossing a solid floor slab.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_vert_no_view_only_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "axon(azim=0, elev=85)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_vert_no_view_only_qwen2.5vl_32b/step_1_axon.png",
+        "thought": "The current axonometric view shows the exterior of the building but does not provide clear visibility of the interior topology or the presence of sealed doors. To determine if there is a direct vertical opening connecting points A and B without crossing a solid floor slab, we need to explore the interior of the building. A top-down view or a section view through the relevant area would be informative."
+      },
+      {
+        "step": 2,
+        "label": "axon(azim=0, elev=5)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_vert_no_view_only_qwen2.5vl_32b/step_2_axon.png",
+        "thought": "(→ Final Answer: YES) The section view reveals the interior structure of the building, including the floor slabs and potential verti"
+      }
+    ],
+    "task_id": "fzk_vert_no",
+    "building": "fzk_haus"
+  },
+  {
+    "run_name": "sc_fzk_vert_yes",
+    "model": "qwen2.5vl:32b",
+    "mode": "view_only",
+    "question": "Point A is at (x=2.0, y=5.2, z=1.45 m) and Point B is at (x=2.0, y=5.2, z=4.20 m). Under sealed doors, do A and B belong to the same continuous interior region (connected via an open stair/vertical opening)? Answer YES or NO.",
+    "gold": "YES",
+    "pred": "NO",
+    "correct": false,
+    "num_tool_steps": 3,
+    "total_elapsed_s": 68.64,
+    "final_reason": "The axonometric views from multiple angles do not show any vertical openings or internal structures that would connect points A and B.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_vert_yes_view_only_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "axon(azim=-90, elev=30)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_vert_yes_view_only_qwen2.5vl_32b/step_1_axon.png",
+        "thought": "The current axonometric view shows the exterior of the building and does not provide any information about the interior topology or the presence of sealed doors and open stairs. To determine if points A and B belong to the same continuous interior region, we need to explore the interior of the building."
+      },
+      {
+        "step": 2,
+        "label": "axon(azim=0, elev=30)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_vert_yes_view_only_qwen2.5vl_32b/step_2_axon.png",
+        "thought": "The current axonometric view from the side shows the elevation of the building but does not provide clear information about the interior topology or the presence of sealed doors and open stairs. To better understand the interior connectivity, we need a view that reveals more about the internal structure."
+      },
+      {
+        "step": 3,
+        "label": "axon(azim=90, elev=30)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_vert_yes_view_only_qwen2.5vl_32b/step_3_axon.png",
+        "thought": "The current axonometric view from the front shows the elevation and some internal structure of the building. However, it is still not clear whether points A and B belong to the same continuous interior region. To gather more evidence, we need a view that provides a clearer perspective of the interior space and potential vertical openings."
+      }
+    ],
+    "task_id": "fzk_vert_yes",
+    "building": "fzk_haus"
+  },
+  {
+    "run_name": "sc_fzk_h_sealed_no",
+    "model": "qwen2.5vl:32b",
+    "mode": "view_only",
+    "question": "Point A is at (x=2.0, y=8.0, z=1.45 m) and Point B is at (x=9.8, y=8.0, z=1.45 m). With doors sealed closed, can you walk between A and B strictly inside interior free space without crossing a wall or closed door? Answer YES or NO.",
+    "gold": "NO",
+    "pred": "YES",
+    "correct": false,
+    "num_tool_steps": 3,
+    "total_elapsed_s": 72.15,
+    "final_reason": "The previous axonometric views suggest that there is a clear path between points A and B on the ground floor without any obstructions.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_h_sealed_no_view_only_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "axon(azim=0, elev=85)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_h_sealed_no_view_only_qwen2.5vl_32b/step_1_axon.png",
+        "thought": "The current axonometric view shows the exterior of the building and does not provide clear visibility of the interior layout or the path between points A and B. To determine if there is a walkable path strictly inside the interior free space, we need to switch to a view that reveals the interior topology, such as a cross-section or a plan view."
+      },
+      {
+        "step": 2,
+        "label": "axon(azim=0, elev=5)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_h_sealed_no_view_only_qwen2.5vl_32b/step_2_axon.png",
+        "thought": "The current axonometric view from above shows the roof structure and some interior elements, but it does not provide a clear view of the ground floor interior space where points A and B are located. To better assess the walkability between A and B, we need a view that shows the ground floor layout more clearly."
+      },
+      {
+        "step": 3,
+        "label": "axon(azim=0, elev=85)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_h_sealed_no_view_only_qwen2.5vl_32b/step_3_axon.png",
+        "thought": "The current axonometric view from a low angle shows the ground floor layout more clearly, revealing the interior space and the potential path between points A and B. However, the view is still somewhat obstructed by the roof structure. To get a clearer view of the ground floor interior, we should switch to a plan view or a cross-section view that eliminates the roof obstruction."
+      }
+    ],
+    "task_id": "fzk_h_sealed_no",
+    "building": "fzk_haus"
+  },
+  {
+    "run_name": "sc_fzk_h_sealed_yes",
+    "model": "qwen2.5vl:32b",
+    "mode": "view_only",
+    "question": "Point A is at (x=2.0, y=2.2, z=1.45 m) and Point B is at (x=9.8, y=2.2, z=1.45 m). With doors sealed closed, can you walk between A and B strictly inside interior free space without crossing a wall or closed door? Answer YES or NO.",
+    "gold": "YES",
+    "pred": "NO",
+    "correct": false,
+    "num_tool_steps": 2,
+    "total_elapsed_s": 52.18,
+    "final_reason": "The cross-section view shows an interior wall or partition blocking the path between points A and B.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_h_sealed_yes_view_only_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "axon(azim=0, elev=85)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_h_sealed_yes_view_only_qwen2.5vl_32b/step_1_axon.png",
+        "thought": "The current axonometric view shows the exterior of the building and does not provide clear visibility of the interior layout or the path between points A and B. To determine if one can walk between A and B strictly inside the interior free space, we need to visualize the interior topology. A top-down view or a cross-section view would be helpful to see the internal layout and any potential obstructions."
+      },
+      {
+        "step": 2,
+        "label": "axon(azim=0, elev=5)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_h_sealed_yes_view_only_qwen2.5vl_32b/step_2_axon.png",
+        "thought": "(→ Final Answer: NO) The cross-section view along the X-axis shows the interior layout and reveals that there is a wall or partitio"
+      }
+    ],
+    "task_id": "fzk_h_sealed_yes",
+    "building": "fzk_haus"
+  },
+  {
+    "run_name": "sc_fzk_h_open_yes",
+    "model": "qwen2.5vl:32b",
+    "mode": "view_only",
+    "question": "Point A is at (x=2.0, y=8.0, z=1.45 m) and Point B is at (x=9.8, y=8.0, z=1.45 m). With interior doors OPEN, are A and B connected inside the building without crossing any solid wall? Answer YES or NO.",
+    "gold": "YES",
+    "pred": "?",
+    "correct": false,
+    "num_tool_steps": 3,
+    "total_elapsed_s": 70.0,
+    "final_reason": "{\n  \"thought\": \"The current axonometric view from the back shows the building's rear profile and some interior elements. While this view provides additional inf",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_h_open_yes_view_only_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "axon(azim=-90, elev=30)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_h_open_yes_view_only_qwen2.5vl_32b/step_1_axon.png",
+        "thought": "The current axonometric view shows the exterior of the building and does not provide information about the interior topology or the state of doors. To determine if points A and B are connected inside the building without crossing any solid wall, I need to visualize the interior space."
+      },
+      {
+        "step": 2,
+        "label": "axon(azim=0, elev=30)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_h_open_yes_view_only_qwen2.5vl_32b/step_2_axon.png",
+        "thought": "The current axonometric view from the side shows the building's profile but still does not provide clear information about the interior space or the state of the doors. To better understand the interior connectivity, I need a view that reveals the internal layout."
+      },
+      {
+        "step": 3,
+        "label": "axon(azim=90, elev=30)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_h_open_yes_view_only_qwen2.5vl_32b/step_3_axon.png",
+        "thought": "The current axonometric view from the front shows the building's facade and some interior elements, but it is still not clear whether points A and B are connected inside the building without crossing any solid wall. To gain more insight into the interior topology, I need a view that provides a clearer perspective of the internal space."
+      }
+    ],
+    "task_id": "fzk_h_open_yes",
+    "building": "fzk_haus"
+  },
+  {
+    "run_name": "sc_fzk_h_sealed_no2",
+    "model": "qwen2.5vl:32b",
+    "mode": "view_only",
+    "question": "Point A is at (x=2.0, y=8.0, z=1.45 m) and Point B is at (x=5.8, y=8.0, z=1.45 m). With doors sealed closed, can you walk between A and B strictly inside interior free space without crossing a wall or closed door? Answer YES or NO.",
+    "gold": "NO",
+    "pred": "YES",
+    "correct": false,
+    "num_tool_steps": 3,
+    "total_elapsed_s": 69.66,
+    "final_reason": "The axonometric view from the back (Step 3) reveals the interior layout and shows that there is a clear path between points A and B without any obstructions.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_h_sealed_no2_view_only_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "axon(azim=-90, elev=30)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_h_sealed_no2_view_only_qwen2.5vl_32b/step_1_axon.png",
+        "thought": "The current axonometric view shows the exterior of the building and does not provide clear visibility of the interior layout or the path between points A and B. To determine if one can walk between A and B strictly inside the interior free space, we need a view that reveals the interior topology and any potential obstructions such as walls or doors."
+      },
+      {
+        "step": 2,
+        "label": "axon(azim=0, elev=30)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_h_sealed_no2_view_only_qwen2.5vl_32b/step_2_axon.png",
+        "thought": "The current axonometric view from the side shows the building's profile but does not provide detailed interior information about the path between points A and B. To better understand the interior layout and determine if there is a clear path, we need a view that reveals more of the interior space."
+      },
+      {
+        "step": 3,
+        "label": "axon(azim=90, elev=30)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_h_sealed_no2_view_only_qwen2.5vl_32b/step_3_axon.png",
+        "thought": "The current axonometric view from the front shows the building's facade and some interior elements, but it still does not provide a clear view of the path between points A and B. To better assess the interior free space and determine if there is a clear path, we need a view that reveals more of the interior layout."
+      }
+    ],
+    "task_id": "fzk_h_sealed_no2",
+    "building": "fzk_haus"
+  },
+  {
+    "run_name": "sc_dup_cross_no",
+    "model": "qwen2.5vl:32b",
+    "mode": "view_only",
+    "question": "Point A is at (x=2.2, y=-8.9, z=1.60 m) and Point B is at (x=6.6, y=-8.9, z=1.60 m). With interior doors OPEN, are A and B in the same connected dwelling interior without crossing a solid wall? Answer YES or NO.",
+    "gold": "NO",
+    "pred": "YES",
+    "correct": false,
+    "num_tool_steps": 2,
+    "total_elapsed_s": 52.7,
+    "final_reason": "The side view in Step 2 shows an unobstructed path between points A and B with doors open, indicating they are in the same connected dwelling interior.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_dup_cross_no_view_only_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "axon(azim=0, elev=30)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_dup_cross_no_view_only_qwen2.5vl_32b/step_1_axon.png",
+        "thought": "The current axonometric view shows the exterior of the building and does not provide enough interior detail to determine connectivity between points A and B. I need to switch to a view that reveals the interior layout and door positions."
+      },
+      {
+        "step": 2,
+        "label": "axon(azim=90, elev=30)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_dup_cross_no_view_only_qwen2.5vl_32b/step_2_axon.png",
+        "thought": "(→ Final Answer: YES) The current axonometric view from the side provides a clearer view of the interior spaces and door positions. "
+      }
+    ],
+    "task_id": "dup_cross_no",
+    "building": "duplex"
+  },
+  {
+    "run_name": "sc_dup_same_yes",
+    "model": "qwen2.5vl:32b",
+    "mode": "view_only",
+    "question": "Point A is at (x=1.5, y=-8.9, z=1.60 m) and Point B is at (x=3.0, y=-8.9, z=1.60 m). With interior doors OPEN, are A and B in the same connected interior without crossing a solid wall? Answer YES or NO.",
+    "gold": "YES",
+    "pred": "YES",
+    "correct": true,
+    "num_tool_steps": 2,
+    "total_elapsed_s": 51.11,
+    "final_reason": "The plan view in Step 2 shows that points A and B are in the same connected interior space on Level 1 without any solid walls obstructing the path between them.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_dup_same_yes_view_only_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "axon(azim=-90, elev=30)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_dup_same_yes_view_only_qwen2.5vl_32b/step_1_axon.png",
+        "thought": "The current axonometric view shows the exterior of the building and some interior elements, but it does not provide clear visibility of the interior spaces and connections between points A and B. To determine if A and B are in the same connected interior, I need to switch to a view that reveals the interior topology, such as a section or plan view."
+      },
+      {
+        "step": 2,
+        "label": "axon(azim=0, elev=85)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_dup_same_yes_view_only_qwen2.5vl_32b/step_2_axon.png",
+        "thought": "(→ Final Answer: YES) The current axonometric view from above shows the floor plan of the building, revealing the interior spaces an"
+      }
+    ],
+    "task_id": "dup_same_yes",
+    "building": "duplex"
+  },
+  {
+    "run_name": "sc_inst_sealed_no1",
+    "model": "qwen2.5vl:32b",
+    "mode": "view_only",
+    "question": "Point A is at (x=12.1, y=4.4, z=1.50 m) and Point B is at (x=10.5, y=11.4, z=1.50 m) on the ground floor. With doors sealed closed, can you walk between A and B without crossing a solid wall or closed door? Answer YES or NO.",
+    "gold": "NO",
+    "pred": "NO",
+    "correct": true,
+    "num_tool_steps": 2,
+    "total_elapsed_s": 63.02,
+    "final_reason": "The axonometric view at a low elevation angle in Step 2 shows that there is a solid wall or closed door obstructing the path between points A and B on the ground floor. Therefore, it is not possible to walk between A and B without crossing a solid wall or closed door.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_inst_sealed_no1_view_only_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "axon(azim=0, elev=85)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_inst_sealed_no1_view_only_qwen2.5vl_32b/step_1_axon.png",
+        "thought": "The current axonometric view shows the exterior of the building and does not provide information about the interior topology or the presence of walls or doors between points A and B. To determine if one can walk between A and B without crossing a solid wall or closed door, we need to visualize the interior of the ground floor."
+      },
+      {
+        "step": 2,
+        "label": "axon(azim=0, elev=5)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_inst_sealed_no1_view_only_qwen2.5vl_32b/step_2_axon.png",
+        "thought": "(→ Final Answer: NO) The current axonometric view at a low elevation angle provides a clearer perspective of the interior layout on"
+      }
+    ],
+    "task_id": "inst_sealed_no1",
+    "building": "institute"
+  },
+  {
+    "run_name": "sc_inst_sealed_no2",
+    "model": "qwen2.5vl:32b",
+    "mode": "view_only",
+    "question": "Point A is at (x=12.1, y=4.4, z=1.50 m) and Point B is at (x=37.4, y=4.4, z=1.82 m) on the ground floor. With doors sealed closed, can you walk between A and B without crossing a solid wall or closed door? Answer YES or NO.",
+    "gold": "NO",
+    "pred": "NO",
+    "correct": true,
+    "num_tool_steps": 1,
+    "total_elapsed_s": 24.31,
+    "final_reason": "The axonometric view in Step 1 shows a solid wall blocking the path between points A and B on the ground floor.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_inst_sealed_no2_view_only_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "axon(azim=0, elev=30)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_inst_sealed_no2_view_only_qwen2.5vl_32b/step_1_axon.png",
+        "thought": "(→ Final Answer: NO) The new axonometric view shows the interior layout, revealing a solid wall obstructing the path between A and "
+      }
+    ],
+    "task_id": "inst_sealed_no2",
+    "building": "institute"
+  },
+  {
+    "run_name": "sc_inst_open_yes1",
+    "model": "qwen2.5vl:32b",
+    "mode": "view_only",
+    "question": "Point A is at (x=12.1, y=4.4, z=1.50 m) and Point B is at (x=10.5, y=11.4, z=1.50 m) on the ground floor. With interior doors OPEN, are A and B in the same connected interior without crossing a solid wall? Answer YES or NO.",
+    "gold": "YES",
+    "pred": "YES",
+    "correct": true,
+    "num_tool_steps": 2,
+    "total_elapsed_s": 45.6,
+    "final_reason": "The top-down axonometric view in Step 2 clearly shows that points A and B are in the same connected interior space on the ground floor without crossing any solid walls.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_inst_open_yes1_view_only_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "axon(azim=-90, elev=30)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_inst_open_yes1_view_only_qwen2.5vl_32b/step_1_axon.png",
+        "thought": "The current axonometric view shows the exterior of the building and does not provide information about the interior topology or door states. To determine if points A and B are in the same connected interior, I need to switch to a representation that reveals the interior layout and door states."
+      },
+      {
+        "step": 2,
+        "label": "axon(azim=0, elev=85)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_inst_open_yes1_view_only_qwen2.5vl_32b/step_2_axon.png",
+        "thought": "(→ Final Answer: YES) The current top-down axonometric view shows the ground floor layout clearly. From this perspective, I can see "
+      }
+    ],
+    "task_id": "inst_open_yes1",
+    "building": "institute"
+  },
+  {
+    "run_name": "sc_inst_open_yes2",
+    "model": "qwen2.5vl:32b",
+    "mode": "view_only",
+    "question": "Point A is at (x=12.1, y=4.4, z=1.50 m) and Point B is at (x=37.4, y=4.4, z=1.82 m) on the ground floor. With interior doors OPEN, are A and B in the same connected interior without crossing a solid wall? Answer YES or NO.",
+    "gold": "YES",
+    "pred": "YES",
+    "correct": true,
+    "num_tool_steps": 1,
+    "total_elapsed_s": 29.05,
+    "final_reason": "The axonometric view from the front in Step 1 shows the interior layout, and there are no solid walls blocking the path between points A and B on the ground floor. The interior spaces appear to be connected.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_inst_open_yes2_view_only_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "axon(azim=0, elev=30)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_inst_open_yes2_view_only_qwen2.5vl_32b/step_1_axon.png",
+        "thought": "(→ Final Answer: YES) The new axonometric view from the front shows the interior layout more clearly. I can see that there are no so"
+      }
+    ],
+    "task_id": "inst_open_yes2",
+    "building": "institute"
+  },
+  {
+    "run_name": "sc_fzk_vert_no",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_solid",
+    "question": "Point A is at (x=9.8, y=5.2, z=1.45 m) and Point B is directly above it at (x=9.8, y=5.2, z=4.20 m). Under sealed doors, is there a direct vertical opening connecting A and B without crossing a solid floor slab? Answer YES or NO.",
+    "gold": "NO",
+    "pred": "NO",
+    "correct": true,
+    "num_tool_steps": 1,
+    "total_elapsed_s": 43.68,
+    "final_reason": "The vertical section view at x=9.8m shows a solid floor slab at z=2.70m that blocks any direct vertical opening between points A and B.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_vert_no_cosr_solid_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "section(x=9.80)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_vert_no_cosr_solid_qwen2.5vl_32b/step_1_section.png",
+        "thought": "(→ Final Answer: NO) The vertical section view at x=9.8m shows the interior structure of the building along the x-axis. Points A an"
+      }
+    ],
+    "task_id": "fzk_vert_no",
+    "building": "fzk_haus"
+  },
+  {
+    "run_name": "sc_fzk_vert_yes",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_solid",
+    "question": "Point A is at (x=2.0, y=5.2, z=1.45 m) and Point B is at (x=2.0, y=5.2, z=4.20 m). Under sealed doors, do A and B belong to the same continuous interior region (connected via an open stair/vertical opening)? Answer YES or NO.",
+    "gold": "YES",
+    "pred": "YES",
+    "correct": true,
+    "num_tool_steps": 3,
+    "total_elapsed_s": 68.22,
+    "final_reason": "The vertical section shows a staircase connecting the two levels, indicating a continuous interior region.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_vert_yes_cosr_solid_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "plan(z=1.45)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_vert_yes_cosr_solid_qwen2.5vl_32b/step_1_plan.png",
+        "thought": "The axonometric view shows the exterior of the building but does not provide clear visibility of interior spaces or connections. To determine if points A and B belong to the same continuous interior region, we need to examine horizontal cuts (plans) at the relevant z-levels."
+      },
+      {
+        "step": 2,
+        "label": "plan(z=4.20)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_vert_yes_cosr_solid_qwen2.5vl_32b/step_2_plan.png",
+        "thought": "The plan at z=1.45 m shows the layout of the building at the level of point A. There are several sealed doors (orange lines) and windows (blue lines). To determine if points A and B belong to the same continuous interior region, we need to check if there is a vertical connection (open stair/vertical opening) between this level and the level of point B (z=4.20 m)."
+      },
+      {
+        "step": 3,
+        "label": "section(x=2.00)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_vert_yes_cosr_solid_qwen2.5vl_32b/step_3_section.png",
+        "thought": "The plan at z=4.20 m shows the layout of the building at the level of point B. There are no visible sealed doors or windows at this level. To determine if points A and B belong to the same continuous interior region, we need to examine vertical cuts (sections) along the x or y axis to check for any vertical connections between the two levels."
+      }
+    ],
+    "task_id": "fzk_vert_yes",
+    "building": "fzk_haus"
+  },
+  {
+    "run_name": "sc_fzk_h_sealed_no",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_solid",
+    "question": "Point A is at (x=2.0, y=8.0, z=1.45 m) and Point B is at (x=9.8, y=8.0, z=1.45 m). With doors sealed closed, can you walk between A and B strictly inside interior free space without crossing a wall or closed door? Answer YES or NO.",
+    "gold": "NO",
+    "pred": "YES",
+    "correct": false,
+    "num_tool_steps": 1,
+    "total_elapsed_s": 24.74,
+    "final_reason": "The plan view at z=1.45m shows a clear path between A and B without crossing any walls or doors.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_h_sealed_no_cosr_solid_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "plan(z=1.45)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_h_sealed_no_cosr_solid_qwen2.5vl_32b/step_1_plan.png",
+        "thought": "(→ Final Answer: YES) The plan view at z=1.45m shows a continuous path between points A and B without crossing any walls or doors. T"
+      }
+    ],
+    "task_id": "fzk_h_sealed_no",
+    "building": "fzk_haus"
+  },
+  {
+    "run_name": "sc_fzk_h_sealed_yes",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_solid",
+    "question": "Point A is at (x=2.0, y=2.2, z=1.45 m) and Point B is at (x=9.8, y=2.2, z=1.45 m). With doors sealed closed, can you walk between A and B strictly inside interior free space without crossing a wall or closed door? Answer YES or NO.",
+    "gold": "YES",
+    "pred": "YES",
+    "correct": true,
+    "num_tool_steps": 1,
+    "total_elapsed_s": 23.86,
+    "final_reason": "The plan view at the given height shows a clear path between A and B without any walls or doors blocking the way.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_h_sealed_yes_cosr_solid_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "plan(z=1.45)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_h_sealed_yes_cosr_solid_qwen2.5vl_32b/step_1_plan.png",
+        "thought": "(→ Final Answer: YES) The plan view at z=1.45m shows a continuous path from A to B without crossing any walls or doors. There are no"
+      }
+    ],
+    "task_id": "fzk_h_sealed_yes",
+    "building": "fzk_haus"
+  },
+  {
+    "run_name": "sc_fzk_h_open_yes",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_solid",
+    "question": "Point A is at (x=2.0, y=8.0, z=1.45 m) and Point B is at (x=9.8, y=8.0, z=1.45 m). With interior doors OPEN, are A and B connected inside the building without crossing any solid wall? Answer YES or NO.",
+    "gold": "YES",
+    "pred": "YES",
+    "correct": true,
+    "num_tool_steps": 2,
+    "total_elapsed_s": 52.33,
+    "final_reason": "The plan view (Step 1) shows open doors connecting different spaces, and the vertical section (Step 2) confirms no solid walls block the path between A and B at the specified elevation.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_h_open_yes_cosr_solid_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "plan(z=1.45)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_h_open_yes_cosr_solid_qwen2.5vl_32b/step_1_plan.png",
+        "thought": "The axonometric view shows the exterior shape of the building but does not provide clear visibility of the interior layout or door positions. To determine if points A and B are connected without crossing walls, I need to examine horizontal and vertical sections."
+      },
+      {
+        "step": 2,
+        "label": "section(y=8.00)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_h_open_yes_cosr_solid_qwen2.5vl_32b/step_2_section.png",
+        "thought": "(→ Final Answer: YES) The vertical section along the y=8.00m axis shows the alignment of points A and B at z=1.45m. There are no sol"
+      }
+    ],
+    "task_id": "fzk_h_open_yes",
+    "building": "fzk_haus"
+  },
+  {
+    "run_name": "sc_fzk_h_sealed_no2",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_solid",
+    "question": "Point A is at (x=2.0, y=8.0, z=1.45 m) and Point B is at (x=5.8, y=8.0, z=1.45 m). With doors sealed closed, can you walk between A and B strictly inside interior free space without crossing a wall or closed door? Answer YES or NO.",
+    "gold": "NO",
+    "pred": "YES",
+    "correct": false,
+    "num_tool_steps": 1,
+    "total_elapsed_s": 26.54,
+    "final_reason": "The plan view at z=1.45m shows a continuous path from A to B without crossing any walls or doors.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_h_sealed_no2_cosr_solid_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "plan(z=1.45)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_h_sealed_no2_cosr_solid_qwen2.5vl_32b/step_1_plan.png",
+        "thought": "(→ Final Answer: YES) The plan view at z=1.45m shows walls and doors. There is a continuous path from A to B without crossing any wa"
+      }
+    ],
+    "task_id": "fzk_h_sealed_no2",
+    "building": "fzk_haus"
+  },
+  {
+    "run_name": "sc_dup_cross_no",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_solid",
+    "question": "Point A is at (x=2.2, y=-8.9, z=1.60 m) and Point B is at (x=6.6, y=-8.9, z=1.60 m). With interior doors OPEN, are A and B in the same connected dwelling interior without crossing a solid wall? Answer YES or NO.",
+    "gold": "NO",
+    "pred": "YES",
+    "correct": false,
+    "num_tool_steps": 1,
+    "total_elapsed_s": 36.12,
+    "final_reason": "Points A and B are in the same room with no walls or doors blocking the path between them in the plan view at z=1.60m.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_dup_cross_no_cosr_solid_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "plan(z=1.60)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_dup_cross_no_cosr_solid_qwen2.5vl_32b/step_1_plan.png",
+        "thought": "(→ Final Answer: YES) The plan view at z=1.60m shows points A and B are in the same room with no walls between them. There are no do"
+      }
+    ],
+    "task_id": "dup_cross_no",
+    "building": "duplex"
+  },
+  {
+    "run_name": "sc_dup_same_yes",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_solid",
+    "question": "Point A is at (x=1.5, y=-8.9, z=1.60 m) and Point B is at (x=3.0, y=-8.9, z=1.60 m). With interior doors OPEN, are A and B in the same connected interior without crossing a solid wall? Answer YES or NO.",
+    "gold": "YES",
+    "pred": "YES",
+    "correct": true,
+    "num_tool_steps": 1,
+    "total_elapsed_s": 31.46,
+    "final_reason": "The plan view at z=1.60m shows no solid walls between Points A and B, and the doors are open, allowing connectivity.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_dup_same_yes_cosr_solid_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "plan(z=1.60)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_dup_same_yes_cosr_solid_qwen2.5vl_32b/step_1_plan.png",
+        "thought": "(→ Final Answer: YES) The plan view at z=1.60m shows Points A and B are very close to each other, and there are no solid walls betwe"
+      }
+    ],
+    "task_id": "dup_same_yes",
+    "building": "duplex"
+  },
+  {
+    "run_name": "sc_inst_sealed_no1",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_solid",
+    "question": "Point A is at (x=12.1, y=4.4, z=1.50 m) and Point B is at (x=10.5, y=11.4, z=1.50 m) on the ground floor. With doors sealed closed, can you walk between A and B without crossing a solid wall or closed door? Answer YES or NO.",
+    "gold": "NO",
+    "pred": "YES",
+    "correct": false,
+    "num_tool_steps": 1,
+    "total_elapsed_s": 41.47,
+    "final_reason": "The plan view at z=0.00m shows a clear path between points A and B without crossing any walls or doors.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_inst_sealed_no1_cosr_solid_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "plan(z=0.00)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_inst_sealed_no1_cosr_solid_qwen2.5vl_32b/step_1_plan.png",
+        "thought": "(→ Final Answer: YES) The plan view at z=0.00m shows the layout of the ground floor. Points A and B are marked, and there are walls "
+      }
+    ],
+    "task_id": "inst_sealed_no1",
+    "building": "institute"
+  },
+  {
+    "run_name": "sc_inst_sealed_no2",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_solid",
+    "question": "Point A is at (x=12.1, y=4.4, z=1.50 m) and Point B is at (x=37.4, y=4.4, z=1.82 m) on the ground floor. With doors sealed closed, can you walk between A and B without crossing a solid wall or closed door? Answer YES or NO.",
+    "gold": "NO",
+    "pred": "YES",
+    "correct": false,
+    "num_tool_steps": 2,
+    "total_elapsed_s": 58.81,
+    "final_reason": "The plan view (Step 1) shows the ground floor layout with walls and doors, and the section view (Step 2) confirms that there are no solid walls directly between Points A and B at Y=4.40m. Assuming doors are sealed closed as per the question, the section view indicates a clear path between A and B without crossing walls.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_inst_sealed_no2_cosr_solid_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "plan(z=0.00)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_inst_sealed_no2_cosr_solid_qwen2.5vl_32b/step_1_plan.png",
+        "thought": "The axonometric view shows the overall shape and layout of the building, but it does not provide clear visibility of the interior floor plan or the presence of walls and doors. To determine if there is a path between points A and B without crossing walls or doors, I need a horizontal plan view at the ground floor level."
+      },
+      {
+        "step": 2,
+        "label": "section(y=4.40)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_inst_sealed_no2_cosr_solid_qwen2.5vl_32b/step_2_section.png",
+        "thought": "(→ Final Answer: YES) The vertical section at Y=4.40m shows the alignment of Points A and B along the Y-axis. The section view confi"
+      }
+    ],
+    "task_id": "inst_sealed_no2",
+    "building": "institute"
+  },
+  {
+    "run_name": "sc_inst_open_yes1",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_solid",
+    "question": "Point A is at (x=12.1, y=4.4, z=1.50 m) and Point B is at (x=10.5, y=11.4, z=1.50 m) on the ground floor. With interior doors OPEN, are A and B in the same connected interior without crossing a solid wall? Answer YES or NO.",
+    "gold": "YES",
+    "pred": "YES",
+    "correct": true,
+    "num_tool_steps": 1,
+    "total_elapsed_s": 34.56,
+    "final_reason": "The plan view at z=0.00m shows that points A and B are in the same connected interior space without crossing a solid wall, assuming interior doors are open as specified.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_inst_open_yes1_cosr_solid_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "plan(z=0.00)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_inst_open_yes1_cosr_solid_qwen2.5vl_32b/step_1_plan.png",
+        "thought": "(→ Final Answer: YES) The plan view at z=0.00m shows the ground floor layout with walls, doors, and windows. Points A and B are mark"
+      }
+    ],
+    "task_id": "inst_open_yes1",
+    "building": "institute"
+  },
+  {
+    "run_name": "sc_inst_open_yes2",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_solid",
+    "question": "Point A is at (x=12.1, y=4.4, z=1.50 m) and Point B is at (x=37.4, y=4.4, z=1.82 m) on the ground floor. With interior doors OPEN, are A and B in the same connected interior without crossing a solid wall? Answer YES or NO.",
+    "gold": "YES",
+    "pred": "YES",
+    "correct": true,
+    "num_tool_steps": 1,
+    "total_elapsed_s": 33.55,
+    "final_reason": "The plan view at z=0.00m shows an unobstructed path between the approximate locations of Points A and B, with no solid walls in the way and doors marked as open.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_inst_open_yes2_cosr_solid_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "plan(z=0.00)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_inst_open_yes2_cosr_solid_qwen2.5vl_32b/step_1_plan.png",
+        "thought": "(→ Final Answer: YES) The plan view at z=0.00m shows the ground floor layout with walls and doors. Point A is clearly visible, but P"
+      }
+    ],
+    "task_id": "inst_open_yes2",
+    "building": "institute"
+  },
+  {
+    "run_name": "sc_fzk_vert_no",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_full",
+    "question": "Point A is at (x=9.8, y=5.2, z=1.45 m) and Point B is directly above it at (x=9.8, y=5.2, z=4.20 m). Under sealed doors, is there a direct vertical opening connecting A and B without crossing a solid floor slab? Answer YES or NO.",
+    "gold": "NO",
+    "pred": "YES",
+    "correct": false,
+    "num_tool_steps": 1,
+    "total_elapsed_s": 39.21,
+    "final_reason": "The void section at x=9.8m clearly shows a direct vertical opening connecting points A and B without any solid floor slab in the way.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_vert_no_cosr_full_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "void_section(x=9.80, sealed=True)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_vert_no_cosr_full_qwen2.5vl_32b/step_1_void_section.png",
+        "thought": "(→ Final Answer: YES) The void section at x=9.8m shows a direct vertical opening connecting points A and B without crossing a solid "
+      }
+    ],
+    "task_id": "fzk_vert_no",
+    "building": "fzk_haus"
+  },
+  {
+    "run_name": "sc_fzk_vert_yes",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_full",
+    "question": "Point A is at (x=2.0, y=5.2, z=1.45 m) and Point B is at (x=2.0, y=5.2, z=4.20 m). Under sealed doors, do A and B belong to the same continuous interior region (connected via an open stair/vertical opening)? Answer YES or NO.",
+    "gold": "YES",
+    "pred": "YES",
+    "correct": true,
+    "num_tool_steps": 1,
+    "total_elapsed_s": 31.7,
+    "final_reason": "Points A and B are in the same teal region in the void section, indicating they belong to the same continuous interior region.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_vert_yes_cosr_full_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "void_section(y=5.20, sealed=True)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_vert_yes_cosr_full_qwen2.5vl_32b/step_1_void_section.png",
+        "thought": "(→ Final Answer: YES) The pure void section at Y=5.20m shows the interior air regions in teal. Points A and B are marked, and they a"
+      }
+    ],
+    "task_id": "fzk_vert_yes",
+    "building": "fzk_haus"
+  },
+  {
+    "run_name": "sc_fzk_h_sealed_no",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_full",
+    "question": "Point A is at (x=2.0, y=8.0, z=1.45 m) and Point B is at (x=9.8, y=8.0, z=1.45 m). With doors sealed closed, can you walk between A and B strictly inside interior free space without crossing a wall or closed door? Answer YES or NO.",
+    "gold": "NO",
+    "pred": "YES",
+    "correct": false,
+    "num_tool_steps": 1,
+    "total_elapsed_s": 33.21,
+    "final_reason": "The void plan at z=1.45m with sealed doors shows a continuous teal path connecting points A and B, indicating an unobstructed interior route.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_h_sealed_no_cosr_full_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "void_plan(z=1.45, sealed=True)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_h_sealed_no_cosr_full_qwen2.5vl_32b/step_1_void_plan.png",
+        "thought": "(→ Final Answer: YES) The pure void plan at z=1.45m shows the interior free space in teal. Points A and B are marked, and there appe"
+      }
+    ],
+    "task_id": "fzk_h_sealed_no",
+    "building": "fzk_haus"
+  },
+  {
+    "run_name": "sc_fzk_h_sealed_yes",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_full",
+    "question": "Point A is at (x=2.0, y=2.2, z=1.45 m) and Point B is at (x=9.8, y=2.2, z=1.45 m). With doors sealed closed, can you walk between A and B strictly inside interior free space without crossing a wall or closed door? Answer YES or NO.",
+    "gold": "YES",
+    "pred": "YES",
+    "correct": true,
+    "num_tool_steps": 1,
+    "total_elapsed_s": 33.78,
+    "final_reason": "The void plan at z=1.45m shows a continuous teal path connecting points A and B, indicating unobstructed interior free space.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_h_sealed_yes_cosr_full_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "void_plan(z=1.45, sealed=True)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_h_sealed_yes_cosr_full_qwen2.5vl_32b/step_1_void_plan.png",
+        "thought": "(→ Final Answer: YES) The void plan at z=1.45m shows the interior free space in teal, with dark areas representing solid walls. Poin"
+      }
+    ],
+    "task_id": "fzk_h_sealed_yes",
+    "building": "fzk_haus"
+  },
+  {
+    "run_name": "sc_fzk_h_open_yes",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_full",
+    "question": "Point A is at (x=2.0, y=8.0, z=1.45 m) and Point B is at (x=9.8, y=8.0, z=1.45 m). With interior doors OPEN, are A and B connected inside the building without crossing any solid wall? Answer YES or NO.",
+    "gold": "YES",
+    "pred": "YES",
+    "correct": true,
+    "num_tool_steps": 1,
+    "total_elapsed_s": 32.45,
+    "final_reason": "The plan view at z=1.45 m shows a continuous path of open doors and interior spaces connecting points A and B without requiring crossing any solid walls.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_h_open_yes_cosr_full_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "plan(z=1.45)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_h_open_yes_cosr_full_qwen2.5vl_32b/step_1_plan.png",
+        "thought": "(→ Final Answer: YES) The plan view at z=1.45 m shows the layout of the building at the elevation of points A and B. There are inter"
+      }
+    ],
+    "task_id": "fzk_h_open_yes",
+    "building": "fzk_haus"
+  },
+  {
+    "run_name": "sc_fzk_h_sealed_no2",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_full",
+    "question": "Point A is at (x=2.0, y=8.0, z=1.45 m) and Point B is at (x=5.8, y=8.0, z=1.45 m). With doors sealed closed, can you walk between A and B strictly inside interior free space without crossing a wall or closed door? Answer YES or NO.",
+    "gold": "NO",
+    "pred": "YES",
+    "correct": false,
+    "num_tool_steps": 1,
+    "total_elapsed_s": 34.11,
+    "final_reason": "The void plan at z=1.45m with sealed doors shows a continuous teal path connecting points A and B without crossing any walls or doors.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_h_sealed_no2_cosr_full_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "void_plan(z=1.45, sealed=True)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_h_sealed_no2_cosr_full_qwen2.5vl_32b/step_1_void_plan.png",
+        "thought": "(→ Final Answer: YES) The void plan at z=1.45m shows the interior free space in teal, with dark lines representing solid walls. Poin"
+      }
+    ],
+    "task_id": "fzk_h_sealed_no2",
+    "building": "fzk_haus"
+  },
+  {
+    "run_name": "sc_dup_cross_no",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_full",
+    "question": "Point A is at (x=2.2, y=-8.9, z=1.60 m) and Point B is at (x=6.6, y=-8.9, z=1.60 m). With interior doors OPEN, are A and B in the same connected dwelling interior without crossing a solid wall? Answer YES or NO.",
+    "gold": "NO",
+    "pred": "YES",
+    "correct": false,
+    "num_tool_steps": 1,
+    "total_elapsed_s": 39.48,
+    "final_reason": "The plan view at z=1.60m shows no solid walls obstructing the path between points A and B, and the doors are specified as open, allowing connectivity.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_dup_cross_no_cosr_full_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "plan(z=1.60)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_dup_cross_no_cosr_full_qwen2.5vl_32b/step_1_plan.png",
+        "thought": "(→ Final Answer: YES) The plan view at z=1.60m shows points A and B are in the same horizontal plane. There are no solid walls direc"
+      }
+    ],
+    "task_id": "dup_cross_no",
+    "building": "duplex"
+  },
+  {
+    "run_name": "sc_dup_same_yes",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_full",
+    "question": "Point A is at (x=1.5, y=-8.9, z=1.60 m) and Point B is at (x=3.0, y=-8.9, z=1.60 m). With interior doors OPEN, are A and B in the same connected interior without crossing a solid wall? Answer YES or NO.",
+    "gold": "YES",
+    "pred": "YES",
+    "correct": true,
+    "num_tool_steps": 1,
+    "total_elapsed_s": 31.79,
+    "final_reason": "Points A and B are in the same connected interior space without crossing a solid wall, as seen in the plan view at z=1.60 m.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_dup_same_yes_cosr_full_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "plan(z=1.60)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_dup_same_yes_cosr_full_qwen2.5vl_32b/step_1_plan.png",
+        "thought": "(→ Final Answer: YES) The plan view at z=1.60 m shows the floor plan and interior layout. Points A and B are marked, and they appear"
+      }
+    ],
+    "task_id": "dup_same_yes",
+    "building": "duplex"
+  },
+  {
+    "run_name": "sc_inst_sealed_no1",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_full",
+    "question": "Point A is at (x=12.1, y=4.4, z=1.50 m) and Point B is at (x=10.5, y=11.4, z=1.50 m) on the ground floor. With doors sealed closed, can you walk between A and B without crossing a solid wall or closed door? Answer YES or NO.",
+    "gold": "NO",
+    "pred": "NO",
+    "correct": true,
+    "num_tool_steps": 2,
+    "total_elapsed_s": 59.36,
+    "final_reason": "The void plan at z=0.00m with sealed doors shows no continuous teal path connecting points A and B, indicating an obstruction by solid walls or closed doors.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_inst_sealed_no1_cosr_full_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "plan(z=0.00)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_inst_sealed_no1_cosr_full_qwen2.5vl_32b/step_1_plan.png",
+        "thought": "To determine if there is a walkable path between points A and B on the ground floor without crossing a solid wall or closed door, I need to examine the floor plan at z=0.00m. The axonometric view does not provide enough detail about the interior layout, so a plan view is necessary."
+      },
+      {
+        "step": 2,
+        "label": "void_plan(z=0.00, sealed=True)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_inst_sealed_no1_cosr_full_qwen2.5vl_32b/step_2_void_plan.png",
+        "thought": "(→ Final Answer: NO) The void plan with sealed doors shows the interior air spaces in teal and solid walls in dark. Points A and B "
+      }
+    ],
+    "task_id": "inst_sealed_no1",
+    "building": "institute"
+  },
+  {
+    "run_name": "sc_inst_sealed_no2",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_full",
+    "question": "Point A is at (x=12.1, y=4.4, z=1.50 m) and Point B is at (x=37.4, y=4.4, z=1.82 m) on the ground floor. With doors sealed closed, can you walk between A and B without crossing a solid wall or closed door? Answer YES or NO.",
+    "gold": "NO",
+    "pred": "NO",
+    "correct": true,
+    "num_tool_steps": 2,
+    "total_elapsed_s": 62.69,
+    "final_reason": "The void plan at Z=0.00m shows Point A within an interior space but not connected to Point B. The void section at Y=4.40m confirms the presence of a solid wall separating the teal areas containing Points A and B, indicating no direct path exists.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_inst_sealed_no2_cosr_full_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "void_plan(z=0.00, sealed=True)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_inst_sealed_no2_cosr_full_qwen2.5vl_32b/step_1_void_plan.png",
+        "thought": "To determine if there is a walkable path between points A and B on the ground floor without crossing a solid wall or closed door, I need to examine the ground floor plan with doors sealed closed. The current axonometric view does not provide enough detail about the interior layout or the presence of doors and walls at the ground floor level."
+      },
+      {
+        "step": 2,
+        "label": "void_section(y=4.40, sealed=True)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_inst_sealed_no2_cosr_full_qwen2.5vl_32b/step_2_void_section.png",
+        "thought": "(→ Final Answer: NO) The pure void section at Y=4.40m shows the vertical alignment of Points A and B. Both points are located withi"
+      }
+    ],
+    "task_id": "inst_sealed_no2",
+    "building": "institute"
+  },
+  {
+    "run_name": "sc_inst_open_yes1",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_full",
+    "question": "Point A is at (x=12.1, y=4.4, z=1.50 m) and Point B is at (x=10.5, y=11.4, z=1.50 m) on the ground floor. With interior doors OPEN, are A and B in the same connected interior without crossing a solid wall? Answer YES or NO.",
+    "gold": "YES",
+    "pred": "NO",
+    "correct": false,
+    "num_tool_steps": 2,
+    "total_elapsed_s": 57.16,
+    "final_reason": "The void plan with doors open (Step 2) shows that Points A and B are in separate teal-colored areas, indicating they are not in the same connected interior space without crossing a solid wall.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_inst_open_yes1_cosr_full_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "plan(z=0.00)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_inst_open_yes1_cosr_full_qwen2.5vl_32b/step_1_plan.png",
+        "thought": "The axonometric view shows the overall shape and structure of the building but does not provide clear visibility of the interior layout or the connectivity between points A and B. To determine if A and B are in the same connected interior space, I need to generate a horizontal plan view at the ground floor level (z=0.00m) with doors open to visualize the interior layout."
+      },
+      {
+        "step": 2,
+        "label": "void_plan(z=0.00, sealed=False)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_inst_open_yes1_cosr_full_qwen2.5vl_32b/step_2_void_plan.png",
+        "thought": "(→ Final Answer: NO) The void plan with doors open shows the interior air spaces in teal. Points A and B are marked on the plan. Fr"
+      }
+    ],
+    "task_id": "inst_open_yes1",
+    "building": "institute"
+  },
+  {
+    "run_name": "sc_inst_open_yes2",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_full",
+    "question": "Point A is at (x=12.1, y=4.4, z=1.50 m) and Point B is at (x=37.4, y=4.4, z=1.82 m) on the ground floor. With interior doors OPEN, are A and B in the same connected interior without crossing a solid wall? Answer YES or NO.",
+    "gold": "YES",
+    "pred": "NO",
+    "correct": false,
+    "num_tool_steps": 2,
+    "total_elapsed_s": 60.7,
+    "final_reason": "The plan view (Step 1) and the pure void plan (Step 2) show that there are no solid walls blocking the path between the general areas where A and B are located. However, the teal areas in the pure void plan do not extend to the location of Point B, indicating that A and B are not in the same connected interior without crossing a solid wall.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_inst_open_yes2_cosr_full_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "plan(z=0.00)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_inst_open_yes2_cosr_full_qwen2.5vl_32b/step_1_plan.png",
+        "thought": "The axonometric view shows the overall shape and structure of the building but does not provide clear interior details or connectivity between points A and B. To determine if A and B are in the same connected interior, I need to examine a horizontal plan view at the ground floor level (z=0.00m) with doors open."
+      },
+      {
+        "step": 2,
+        "label": "void_plan(z=0.00, sealed=False)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_inst_open_yes2_cosr_full_qwen2.5vl_32b/step_2_void_plan.png",
+        "thought": "(→ Final Answer: NO) The pure void plan at z=0.00m with doors open shows the interior air spaces in teal. Point A is visible, and t"
+      }
+    ],
+    "task_id": "inst_open_yes2",
+    "building": "institute"
+  },
+  {
+    "run_name": "sc_fzk_vert_no",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_labeled",
+    "question": "Point A is at (x=9.8, y=5.2, z=1.45 m) and Point B is directly above it at (x=9.8, y=5.2, z=4.20 m). Under sealed doors, is there a direct vertical opening connecting A and B without crossing a solid floor slab? Answer YES or NO.",
+    "gold": "NO",
+    "pred": "NO",
+    "correct": true,
+    "num_tool_steps": 1,
+    "total_elapsed_s": 43.62,
+    "final_reason": "The vertical section shows a solid floor slab at z=2.70m separating points A and B, and there is no visible direct vertical opening connecting them without crossing this slab.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_vert_no_cosr_labeled_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "section(x=9.80)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_vert_no_cosr_labeled_qwen2.5vl_32b/step_1_section.png",
+        "thought": "(→ Final Answer: NO) The vertical section cut along x=9.8m shows the interior of the building. Points A and B are marked on the sec"
+      }
+    ],
+    "task_id": "fzk_vert_no",
+    "building": "fzk_haus"
+  },
+  {
+    "run_name": "sc_fzk_vert_yes",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_labeled",
+    "question": "Point A is at (x=2.0, y=5.2, z=1.45 m) and Point B is at (x=2.0, y=5.2, z=4.20 m). Under sealed doors, do A and B belong to the same continuous interior region (connected via an open stair/vertical opening)? Answer YES or NO.",
+    "gold": "YES",
+    "pred": "NO",
+    "correct": false,
+    "num_tool_steps": 1,
+    "total_elapsed_s": 31.99,
+    "final_reason": "The section view at x=2.0m shows a sealed door between points A and B, blocking vertical connectivity.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_vert_yes_cosr_labeled_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "section(x=2.00)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_vert_yes_cosr_labeled_qwen2.5vl_32b/step_1_section.png",
+        "thought": "(→ Final Answer: NO) The vertical section cut at x=2.0m shows that points A and B are vertically aligned but separated by a sealed "
+      }
+    ],
+    "task_id": "fzk_vert_yes",
+    "building": "fzk_haus"
+  },
+  {
+    "run_name": "sc_fzk_h_sealed_no",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_labeled",
+    "question": "Point A is at (x=2.0, y=8.0, z=1.45 m) and Point B is at (x=9.8, y=8.0, z=1.45 m). With doors sealed closed, can you walk between A and B strictly inside interior free space without crossing a wall or closed door? Answer YES or NO.",
+    "gold": "NO",
+    "pred": "NO",
+    "correct": true,
+    "num_tool_steps": 3,
+    "total_elapsed_s": 70.72,
+    "final_reason": "The void plan at z=1.45m with sealed doors shows that points A and B are in disconnected regions, indicating no direct path exists between them.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_h_sealed_no_cosr_labeled_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "plan(z=1.45)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_h_sealed_no_cosr_labeled_qwen2.5vl_32b/step_1_plan.png",
+        "thought": "The axonometric view shows the exterior shape but does not provide clear visibility of interior topology or connectivity between points A and B. A horizontal plan cut at z=1.45m will reveal the interior layout and any potential obstructions."
+      },
+      {
+        "step": 2,
+        "label": "section(x=6.00)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_h_sealed_no_cosr_labeled_qwen2.5vl_32b/step_2_section.png",
+        "thought": "The plan view at z=1.45m shows that points A and B are on opposite sides of a series of walls and doors. To determine connectivity, we need to check if there are any sealed doors blocking the path or if there are alternative routes. A vertical section along the x-axis at x=6m will help identify if there are any vertical obstructions or alternative paths."
+      },
+      {
+        "step": 3,
+        "label": "void_plan(z=1.45, sealed=True)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_h_sealed_no_cosr_labeled_qwen2.5vl_32b/step_3_void_plan.png",
+        "thought": "The vertical section at x=6m shows that there are no vertical obstructions between the floor and ceiling at this location. However, the plan view indicates that there are horizontal walls and doors that may block the path between A and B. To confirm connectivity, we need to check if the doors are sealed or if there are any voids that connect the spaces."
+      }
+    ],
+    "task_id": "fzk_h_sealed_no",
+    "building": "fzk_haus"
+  },
+  {
+    "run_name": "sc_fzk_h_sealed_yes",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_labeled",
+    "question": "Point A is at (x=2.0, y=2.2, z=1.45 m) and Point B is at (x=9.8, y=2.2, z=1.45 m). With doors sealed closed, can you walk between A and B strictly inside interior free space without crossing a wall or closed door? Answer YES or NO.",
+    "gold": "YES",
+    "pred": "NO",
+    "correct": false,
+    "num_tool_steps": 1,
+    "total_elapsed_s": 30.18,
+    "final_reason": "The plan view at z=1.45m shows walls and doors obstructing a direct path between points A and B.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_h_sealed_yes_cosr_labeled_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "plan(z=1.45)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_h_sealed_yes_cosr_labeled_qwen2.5vl_32b/step_1_plan.png",
+        "thought": "(→ Final Answer: NO) The plan view at z=1.45m shows that points A and B are on opposite sides of a series of walls and doors. There"
+      }
+    ],
+    "task_id": "fzk_h_sealed_yes",
+    "building": "fzk_haus"
+  },
+  {
+    "run_name": "sc_fzk_h_open_yes",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_labeled",
+    "question": "Point A is at (x=2.0, y=8.0, z=1.45 m) and Point B is at (x=9.8, y=8.0, z=1.45 m). With interior doors OPEN, are A and B connected inside the building without crossing any solid wall? Answer YES or NO.",
+    "gold": "YES",
+    "pred": "YES",
+    "correct": true,
+    "num_tool_steps": 2,
+    "total_elapsed_s": 51.51,
+    "final_reason": "The void plan at z=1.45m shows points A and B in the same connected region, indicating they are connected without crossing any solid walls.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_h_open_yes_cosr_labeled_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "plan(z=1.45)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_h_open_yes_cosr_labeled_qwen2.5vl_32b/step_1_plan.png",
+        "thought": "The axonometric view shows the exterior shape of the building but does not provide clear visibility of the interior topology or connections between points A and B. To determine if A and B are connected without crossing walls, I need to examine interior views such as plans or sections."
+      },
+      {
+        "step": 2,
+        "label": "void_plan(z=1.45, sealed=False)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_h_open_yes_cosr_labeled_qwen2.5vl_32b/step_2_void_plan.png",
+        "thought": "(→ Final Answer: YES) The void plan at z=1.45m with open doors shows that points A and B are in the same connected region, indicated"
+      }
+    ],
+    "task_id": "fzk_h_open_yes",
+    "building": "fzk_haus"
+  },
+  {
+    "run_name": "sc_fzk_h_sealed_no2",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_labeled",
+    "question": "Point A is at (x=2.0, y=8.0, z=1.45 m) and Point B is at (x=5.8, y=8.0, z=1.45 m). With doors sealed closed, can you walk between A and B strictly inside interior free space without crossing a wall or closed door? Answer YES or NO.",
+    "gold": "NO",
+    "pred": "NO",
+    "correct": true,
+    "num_tool_steps": 1,
+    "total_elapsed_s": 29.58,
+    "final_reason": "The plan view at z=1.45m shows a wall with a closed door (W4) separating points A and B, preventing direct interior movement between them.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_h_sealed_no2_cosr_labeled_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "plan(z=1.45)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_fzk_h_sealed_no2_cosr_labeled_qwen2.5vl_32b/step_1_plan.png",
+        "thought": "(→ Final Answer: NO) The plan view at z=1.45m shows that points A and B are in separate rooms divided by a wall with a door (W4). S"
+      }
+    ],
+    "task_id": "fzk_h_sealed_no2",
+    "building": "fzk_haus"
+  },
+  {
+    "run_name": "sc_dup_cross_no",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_labeled",
+    "question": "Point A is at (x=2.2, y=-8.9, z=1.60 m) and Point B is at (x=6.6, y=-8.9, z=1.60 m). With interior doors OPEN, are A and B in the same connected dwelling interior without crossing a solid wall? Answer YES or NO.",
+    "gold": "NO",
+    "pred": "YES",
+    "correct": false,
+    "num_tool_steps": 2,
+    "total_elapsed_s": 55.11,
+    "final_reason": "Points A and B are in the same colored region in the void plan, indicating they are connected without crossing a solid wall.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_dup_cross_no_cosr_labeled_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "plan(z=1.60)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_dup_cross_no_cosr_labeled_qwen2.5vl_32b/step_1_plan.png",
+        "thought": "The axonometric view shows the exterior and some interior elements, but it is not clear if Points A and B are in the same connected space without crossing a solid wall. A horizontal plan cut at z=1.60m will help visualize the interior layout at that level."
+      },
+      {
+        "step": 2,
+        "label": "void_plan(z=1.60, sealed=False)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_dup_cross_no_cosr_labeled_qwen2.5vl_32b/step_2_void_plan.png",
+        "thought": "(→ Final Answer: YES) The symbolic-assisted void plan at z=1.60m with interior doors open shows that Points A and B are in the same "
+      }
+    ],
+    "task_id": "dup_cross_no",
+    "building": "duplex"
+  },
+  {
+    "run_name": "sc_dup_same_yes",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_labeled",
+    "question": "Point A is at (x=1.5, y=-8.9, z=1.60 m) and Point B is at (x=3.0, y=-8.9, z=1.60 m). With interior doors OPEN, are A and B in the same connected interior without crossing a solid wall? Answer YES or NO.",
+    "gold": "YES",
+    "pred": "YES",
+    "correct": true,
+    "num_tool_steps": 1,
+    "total_elapsed_s": 29.83,
+    "final_reason": "Points A and B are in the same room with no walls or barriers between them in the plan view at z=1.60 m.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_dup_same_yes_cosr_labeled_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "plan(z=1.60)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_dup_same_yes_cosr_labeled_qwen2.5vl_32b/step_1_plan.png",
+        "thought": "(→ Final Answer: YES) The plan view at z=1.60 m shows Points A and B are very close to each other, and they are located in the same "
+      }
+    ],
+    "task_id": "dup_same_yes",
+    "building": "duplex"
+  },
+  {
+    "run_name": "sc_inst_sealed_no1",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_labeled",
+    "question": "Point A is at (x=12.1, y=4.4, z=1.50 m) and Point B is at (x=10.5, y=11.4, z=1.50 m) on the ground floor. With doors sealed closed, can you walk between A and B without crossing a solid wall or closed door? Answer YES or NO.",
+    "gold": "NO",
+    "pred": "NO",
+    "correct": true,
+    "num_tool_steps": 2,
+    "total_elapsed_s": 60.83,
+    "final_reason": "Points A and B are in different colored regions in the void plan, indicating they are not connected by an unobstructed path.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_inst_sealed_no1_cosr_labeled_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "plan(z=0.00)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_inst_sealed_no1_cosr_labeled_qwen2.5vl_32b/step_1_plan.png",
+        "thought": "To determine if there is a walkable path between points A and B on the ground floor without crossing a solid wall or closed door, I need to examine the floor plan at z=0.00m. The axonometric view does not provide enough detail about the interior layout, so a horizontal cut (plan) at the ground floor level is necessary."
+      },
+      {
+        "step": 2,
+        "label": "void_plan(z=0.00, sealed=True)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_inst_sealed_no1_cosr_labeled_qwen2.5vl_32b/step_2_void_plan.png",
+        "thought": "(→ Final Answer: NO) The symbolic-assisted void plan at z=0.00m with sealed doors shows that points A and B are in different colore"
+      }
+    ],
+    "task_id": "inst_sealed_no1",
+    "building": "institute"
+  },
+  {
+    "run_name": "sc_inst_sealed_no2",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_labeled",
+    "question": "Point A is at (x=12.1, y=4.4, z=1.50 m) and Point B is at (x=37.4, y=4.4, z=1.82 m) on the ground floor. With doors sealed closed, can you walk between A and B without crossing a solid wall or closed door? Answer YES or NO.",
+    "gold": "NO",
+    "pred": "YES",
+    "correct": false,
+    "num_tool_steps": 2,
+    "total_elapsed_s": 68.53,
+    "final_reason": "The void analysis at z=0.00m shows that Points A and B are in the same connected region, indicating a continuous path without crossing walls or sealed doors.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_inst_sealed_no2_cosr_labeled_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "plan(z=0.00)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_inst_sealed_no2_cosr_labeled_qwen2.5vl_32b/step_1_plan.png",
+        "thought": "The axonometric view shows the overall shape and layout of the building, but it does not provide clear visibility of the interior floor plan or the connectivity between points A and B. To determine if there is a walkable path between A and B without crossing walls or doors, I need to examine a horizontal cut (plan view) at the ground floor level (z=0.00m)."
+      },
+      {
+        "step": 2,
+        "label": "void_plan(z=0.00, sealed=True)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_inst_sealed_no2_cosr_labeled_qwen2.5vl_32b/step_2_void_plan.png",
+        "thought": "(→ Final Answer: YES) The void analysis at z=0.00m with sealed doors shows different colored regions representing disconnected space"
+      }
+    ],
+    "task_id": "inst_sealed_no2",
+    "building": "institute"
+  },
+  {
+    "run_name": "sc_inst_open_yes1",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_labeled",
+    "question": "Point A is at (x=12.1, y=4.4, z=1.50 m) and Point B is at (x=10.5, y=11.4, z=1.50 m) on the ground floor. With interior doors OPEN, are A and B in the same connected interior without crossing a solid wall? Answer YES or NO.",
+    "gold": "YES",
+    "pred": "YES",
+    "correct": true,
+    "num_tool_steps": 2,
+    "total_elapsed_s": 51.07,
+    "final_reason": "Points A and B are in the same colored region in the void plan, showing they are connected without crossing solid walls.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_inst_open_yes1_cosr_labeled_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "plan(z=0.00)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_inst_open_yes1_cosr_labeled_qwen2.5vl_32b/step_1_plan.png",
+        "thought": "The axonometric view shows the overall shape and structure of the building but does not provide clear interior details or connectivity information. To determine if points A and B are in the same connected interior, I need to examine a horizontal plan view at the ground floor level (z=0.00m)."
+      },
+      {
+        "step": 2,
+        "label": "void_plan(z=0.00, sealed=False)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_inst_open_yes1_cosr_labeled_qwen2.5vl_32b/step_2_void_plan.png",
+        "thought": "(→ Final Answer: YES) The symbolic-assisted void plan at z=0.00m with doors open shows distinct regions in different colors. Points "
+      }
+    ],
+    "task_id": "inst_open_yes1",
+    "building": "institute"
+  },
+  {
+    "run_name": "sc_inst_open_yes2",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_labeled",
+    "question": "Point A is at (x=12.1, y=4.4, z=1.50 m) and Point B is at (x=37.4, y=4.4, z=1.82 m) on the ground floor. With interior doors OPEN, are A and B in the same connected interior without crossing a solid wall? Answer YES or NO.",
+    "gold": "YES",
+    "pred": "YES",
+    "correct": true,
+    "num_tool_steps": 2,
+    "total_elapsed_s": 56.53,
+    "final_reason": "Points A and B are in the same colored region in the void plan, indicating they are in the same connected interior space.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_inst_open_yes2_cosr_labeled_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "plan(z=0.00)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_inst_open_yes2_cosr_labeled_qwen2.5vl_32b/step_1_plan.png",
+        "thought": "The axonometric view shows the overall shape and structure of the building but does not provide clear interior details or connectivity information. To determine if points A and B are in the same connected interior, I need to examine horizontal cuts (plans) at the relevant floor level."
+      },
+      {
+        "step": 2,
+        "label": "void_plan(z=0.00, sealed=False)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/sc_inst_open_yes2_cosr_labeled_qwen2.5vl_32b/step_2_void_plan.png",
+        "thought": "(→ Final Answer: YES) The symbolic-assisted void plan at z=0.00m with doors open shows distinct regions in different colors. Point A"
+      }
+    ],
+    "task_id": "inst_open_yes2",
+    "building": "institute"
+  },
+  {
+    "run_name": "ext_off_open_no",
+    "model": "qwen2.5vl:32b",
+    "mode": "view_only",
+    "question": "Point A is at (x=4.6, y=9.3, z=1.76 m) and Point B is at (x=-10.5, y=-3.0, z=1.76 m) on the ground floor. With interior doors OPEN, are A and B in the same connected interior without crossing a solid wall? Answer YES or NO.",
+    "gold": "NO",
+    "pred": "YES",
+    "correct": false,
+    "num_tool_steps": 2,
+    "total_elapsed_s": 52.39,
+    "final_reason": "The top-down view in Step 2 clearly shows a direct path between points A and B without any solid walls obstructing the way, indicating they are in the same connected interior.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_off_open_no_view_only_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "axon(azim=0, elev=30)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_off_open_no_view_only_qwen2.5vl_32b/step_1_axon.png",
+        "thought": "The current axonometric view shows the exterior and some interior structure, but it is not clear if there is a direct path between points A and B without crossing a solid wall. To determine connectivity, we need a view that reveals the interior layout more clearly."
+      },
+      {
+        "step": 2,
+        "label": "axon(azim=0, elev=85)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_off_open_no_view_only_qwen2.5vl_32b/step_2_axon.png",
+        "thought": "(→ Final Answer: YES) The top-down view of the ground floor provides a clear layout of the interior spaces. From this perspective, i"
+      }
+    ],
+    "task_id": "off_open_no",
+    "building": "office"
+  },
+  {
+    "run_name": "ext_off_sealed_no",
+    "model": "qwen2.5vl:32b",
+    "mode": "view_only",
+    "question": "Point A is at (x=4.6, y=9.3, z=1.76 m) and Point B is at (x=-10.5, y=-3.0, z=1.76 m) on the ground floor. With doors sealed closed, can you walk between A and B without crossing a solid wall or closed door? Answer YES or NO.",
+    "gold": "NO",
+    "pred": "YES",
+    "correct": false,
+    "num_tool_steps": 2,
+    "total_elapsed_s": 43.56,
+    "final_reason": "The top-down view in Step 2 shows a clear path between points A and B on the ground floor without any visible obstructions.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_off_sealed_no_view_only_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "axon(azim=-90, elev=30)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_off_sealed_no_view_only_qwen2.5vl_32b/step_1_axon.png",
+        "thought": "The current axonometric view shows the exterior of the building and part of the interior, but it is not clear if there is a direct path between points A and B on the ground floor without crossing walls or doors. To determine this, we need a more detailed interior view."
+      },
+      {
+        "step": 2,
+        "label": "axon(azim=0, elev=85)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_off_sealed_no_view_only_qwen2.5vl_32b/step_2_axon.png",
+        "thought": "(→ Final Answer: YES) The top-down view provides a clear layout of the ground floor. From this perspective, it appears there is a di"
+      }
+    ],
+    "task_id": "off_sealed_no",
+    "building": "office"
+  },
+  {
+    "run_name": "ext_off_same_yes1",
+    "model": "qwen2.5vl:32b",
+    "mode": "view_only",
+    "question": "Point A is at (x=4.6, y=9.3, z=1.76 m) and Point B is at (x=5.5, y=9.3, z=1.76 m) on the ground floor. With doors sealed closed, can you walk between A and B strictly inside the same interior room without crossing a wall or closed door? Answer YES or NO.",
+    "gold": "YES",
+    "pred": "YES",
+    "correct": true,
+    "num_tool_steps": 1,
+    "total_elapsed_s": 24.67,
+    "final_reason": "The axonometric view from Step 1 shows Points A and B are in the same room on the ground floor without any obstructions between them.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_off_same_yes1_view_only_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "axon(azim=-90, elev=30)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_off_same_yes1_view_only_qwen2.5vl_32b/step_1_axon.png",
+        "thought": "(→ Final Answer: YES) The new axonometric view from the side shows the interior layout, including walls and doors. I can see that Po"
+      }
+    ],
+    "task_id": "off_same_yes1",
+    "building": "office"
+  },
+  {
+    "run_name": "ext_off_same_yes2",
+    "model": "qwen2.5vl:32b",
+    "mode": "view_only",
+    "question": "Point A is at (x=-10.5, y=-3.0, z=1.76 m) and Point B is at (x=-9.6, y=-3.0, z=1.76 m) on the ground floor. With interior doors OPEN, are A and B in the same connected interior without crossing a solid wall? Answer YES or NO.",
+    "gold": "YES",
+    "pred": "YES",
+    "correct": true,
+    "num_tool_steps": 1,
+    "total_elapsed_s": 26.1,
+    "final_reason": "The side view in Step 1 shows an unobstructed path between points A and B on the ground floor without crossing any solid walls, given the doors are open.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_off_same_yes2_view_only_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "axon(azim=-90, elev=30)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_off_same_yes2_view_only_qwen2.5vl_32b/step_1_axon.png",
+        "thought": "(→ Final Answer: YES) This side view shows the interior layout, including walls and doors. I can see that points A and B are on the "
+      }
+    ],
+    "task_id": "off_same_yes2",
+    "building": "office"
+  },
+  {
+    "run_name": "ext_smi_cross_no1",
+    "model": "qwen2.5vl:32b",
+    "mode": "view_only",
+    "question": "Point A is at (x=56.6, y=3.9, z=1.50 m) and Point B is at (x=26.6, y=3.9, z=1.50 m) on the ground floor. With interior doors OPEN, are A and B in the same connected apartment unit without crossing a solid party wall? Answer YES or NO.",
+    "gold": "NO",
+    "pred": "NO",
+    "correct": true,
+    "num_tool_steps": 2,
+    "total_elapsed_s": 57.92,
+    "final_reason": "In the top-down view, points A and B are located on opposite sides of a solid party wall, indicating that they are in different apartment units. Therefore, it is not possible to connect A and B without crossing a solid party wall.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_cross_no1_view_only_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "axon(azim=-90, elev=30)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_cross_no1_view_only_qwen2.5vl_32b/step_1_axon.png",
+        "thought": "The current axonometric view shows the exterior of the building and does not provide any information about the interior layout or the connectivity of points A and B within the building. To determine if A and B are in the same connected apartment unit without crossing a solid party wall, we need to explore the interior topology."
+      },
+      {
+        "step": 2,
+        "label": "axon(azim=0, elev=85)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_cross_no1_view_only_qwen2.5vl_32b/step_2_axon.png",
+        "thought": "(→ Final Answer: NO) The current axonometric view from above shows the floor plan of the building. This view reveals the layout of "
+      }
+    ],
+    "task_id": "smi_cross_no1",
+    "building": "smiley"
+  },
+  {
+    "run_name": "ext_smi_cross_no2",
+    "model": "qwen2.5vl:32b",
+    "mode": "view_only",
+    "question": "Point A is at (x=18.9, y=3.9, z=1.50 m) and Point B is at (x=49.0, y=3.9, z=1.50 m) on the ground floor. With interior doors OPEN, are A and B in the same connected apartment unit without crossing a solid party wall? Answer YES or NO.",
+    "gold": "NO",
+    "pred": "NO",
+    "correct": true,
+    "num_tool_steps": 3,
+    "total_elapsed_s": 72.79,
+    "final_reason": "The available views do not provide sufficient evidence to conclude that points A and B are in the same connected apartment unit without crossing a solid party wall.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_cross_no2_view_only_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "axon(azim=-90, elev=30)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_cross_no2_view_only_qwen2.5vl_32b/step_1_axon.png",
+        "thought": "The current axonometric view shows the exterior of the building and does not provide any information about the interior layout or the connectivity of points A and B within the building. To determine if A and B are in the same connected apartment unit without crossing a solid party wall, we need to explore the interior topology."
+      },
+      {
+        "step": 2,
+        "label": "axon(azim=0, elev=85)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_cross_no2_view_only_qwen2.5vl_32b/step_2_axon.png",
+        "thought": "The current axonometric view from the side shows the building's elevation and the arrangement of floors. However, it still does not provide detailed interior information about the connectivity of points A and B. To better understand the interior layout, we need a view that reveals the floor plan and interior partitions."
+      },
+      {
+        "step": 3,
+        "label": "axon(azim=-90, elev=45)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_cross_no2_view_only_qwen2.5vl_32b/step_3_axon.png",
+        "thought": "The current axonometric view from above shows the floor plan of the building. This view helps in understanding the layout of the ground floor where points A and B are located. However, the view does not provide clear evidence about the connectivity of A and B without crossing a solid party wall. To gather more evidence, we need a view that shows the interior partitions and connections more clearly."
+      }
+    ],
+    "task_id": "smi_cross_no2",
+    "building": "smiley"
+  },
+  {
+    "run_name": "ext_smi_cross_no3",
+    "model": "qwen2.5vl:32b",
+    "mode": "view_only",
+    "question": "Point A is at (x=11.3, y=3.9, z=1.50 m) and Point B is at (x=41.4, y=3.9, z=1.50 m) on the ground floor. With interior doors OPEN, are A and B in the same connected apartment unit without crossing a solid party wall? Answer YES or NO.",
+    "gold": "NO",
+    "pred": "YES",
+    "correct": false,
+    "num_tool_steps": 3,
+    "total_elapsed_s": 71.03,
+    "final_reason": "The axonometric view from the opposite side shows the interior partitions and connections, indicating that points A and B are in the same connected apartment unit without crossing a solid party wall.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_cross_no3_view_only_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "axon(azim=-90, elev=30)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_cross_no3_view_only_qwen2.5vl_32b/step_1_axon.png",
+        "thought": "The current axonometric view shows the exterior of the building and does not provide any information about the interior layout or the connectivity of points A and B within the building. To determine if A and B are in the same connected apartment unit without crossing a solid party wall, we need to explore the interior topology."
+      },
+      {
+        "step": 2,
+        "label": "axon(azim=0, elev=85)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_cross_no3_view_only_qwen2.5vl_32b/step_2_axon.png",
+        "thought": "The current axonometric view from the side shows the building's elevation and the arrangement of floors. However, it still does not provide detailed interior information about the connectivity of points A and B. To better understand the interior layout, we need a view that reveals the floor plan and interior partitions."
+      },
+      {
+        "step": 3,
+        "label": "axon(azim=90, elev=30)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_cross_no3_view_only_qwen2.5vl_32b/step_3_axon.png",
+        "thought": "The current axonometric view from above shows the floor plan of the building. This view helps in understanding the layout of the ground floor where points A and B are located. However, the view does not provide clear evidence about the connectivity of A and B without crossing a solid party wall. To gather more detailed evidence, we need a view that shows the interior partitions and connections more clearly."
+      }
+    ],
+    "task_id": "smi_cross_no3",
+    "building": "smiley"
+  },
+  {
+    "run_name": "ext_smi_cross_no4",
+    "model": "qwen2.5vl:32b",
+    "mode": "view_only",
+    "question": "Point A is at (x=71.4, y=3.9, z=1.50 m) and Point B is at (x=4.1, y=3.9, z=1.50 m) on the ground floor. With doors sealed closed, can you walk between A and B inside the building without crossing a wall or closed door? Answer YES or NO.",
+    "gold": "NO",
+    "pred": "YES",
+    "correct": false,
+    "num_tool_steps": 3,
+    "total_elapsed_s": 69.12,
+    "final_reason": "The axonometric views suggest that there are no visible obstructions preventing movement between points A and B on the ground floor.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_cross_no4_view_only_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "axon(azim=-90, elev=28)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_cross_no4_view_only_qwen2.5vl_32b/step_1_axon.png",
+        "thought": "The current axonometric view shows the exterior of the building and does not provide information about the interior layout or the presence of walls and doors. To determine if one can walk between points A and B without crossing a wall or closed door, we need to see the interior layout."
+      },
+      {
+        "step": 2,
+        "label": "axon(azim=0, elev=28)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_cross_no4_view_only_qwen2.5vl_32b/step_2_axon.png",
+        "thought": "The current axonometric view from the side shows the building's profile but does not provide detailed interior information about the ground floor. To determine if one can walk between points A and B without crossing a wall or closed door, we need a more detailed interior view."
+      },
+      {
+        "step": 3,
+        "label": "axon(azim=90, elev=28)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_cross_no4_view_only_qwen2.5vl_32b/step_3_axon.png",
+        "thought": "The current axonometric view from the front shows the building's facade but does not provide detailed interior information about the ground floor. To determine if one can walk between points A and B without crossing a wall or closed door, we need a more detailed interior view."
+      }
+    ],
+    "task_id": "smi_cross_no4",
+    "building": "smiley"
+  },
+  {
+    "run_name": "ext_smi_same_yes1",
+    "model": "qwen2.5vl:32b",
+    "mode": "view_only",
+    "question": "Point A is at (x=56.6, y=3.9, z=1.50 m) and Point B is at (x=57.6, y=3.9, z=1.50 m) on the ground floor. With interior doors OPEN, are A and B in the same connected interior without crossing a solid wall? Answer YES or NO.",
+    "gold": "YES",
+    "pred": "NO",
+    "correct": false,
+    "num_tool_steps": 3,
+    "total_elapsed_s": 59.11,
+    "final_reason": "Insufficient interior information to determine connectivity between points A and B.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_same_yes1_view_only_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "axon(azim=-90, elev=30)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_same_yes1_view_only_qwen2.5vl_32b/step_1_axon.png",
+        "thought": "The current axonometric view shows the exterior of the building and does not provide any information about the interior topology or the positions of doors. To determine if points A and B are in the same connected interior space, I need to switch to a representation that reveals the interior layout and door states."
+      },
+      {
+        "step": 2,
+        "label": "axon(azim=0, elev=30)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_same_yes1_view_only_qwen2.5vl_32b/step_2_axon.png",
+        "thought": "The current axonometric view from the side still only shows the exterior of the building and does not reveal the interior layout or door states. I need to switch to a representation that shows the interior space and the connectivity between points A and B."
+      },
+      {
+        "step": 3,
+        "label": "axon(azim=90, elev=30)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_same_yes1_view_only_qwen2.5vl_32b/step_3_axon.png",
+        "thought": "The current axonometric view from the front still only shows the exterior of the building and does not reveal the interior layout or door states. I need to switch to a representation that shows the interior space and the connectivity between points A and B."
+      }
+    ],
+    "task_id": "smi_same_yes1",
+    "building": "smiley"
+  },
+  {
+    "run_name": "ext_smi_same_yes2",
+    "model": "qwen2.5vl:32b",
+    "mode": "view_only",
+    "question": "Point A is at (x=26.6, y=3.9, z=1.50 m) and Point B is at (x=27.6, y=3.9, z=1.50 m) on the ground floor. With interior doors OPEN, are A and B in the same connected interior without crossing a solid wall? Answer YES or NO.",
+    "gold": "YES",
+    "pred": "NO",
+    "correct": false,
+    "num_tool_steps": 2,
+    "total_elapsed_s": 52.13,
+    "final_reason": "Despite multiple axonometric views, the interior topology and door states remain unclear. Without clear visibility of the interior layout and the specific locations of points A and B, I cannot determine if they are in the same connected interior space.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_same_yes2_view_only_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "axon(azim=-52, elev=28)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_same_yes2_view_only_qwen2.5vl_32b/step_1_axon.png",
+        "thought": "The current axonometric view shows the exterior of the building and does not provide information about the interior topology or the presence of doors. To determine if points A and B are in the same connected interior space, I need to switch to a representation that reveals the interior layout and door states."
+      },
+      {
+        "step": 2,
+        "label": "axon(azim=120, elev=30)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_same_yes2_view_only_qwen2.5vl_32b/step_2_axon.png",
+        "thought": "(→ Final Answer: NO) The new axonometric view from a different angle still does not provide sufficient detail about the interior la"
+      }
+    ],
+    "task_id": "smi_same_yes2",
+    "building": "smiley"
+  },
+  {
+    "run_name": "ext_smi_same_yes3",
+    "model": "qwen2.5vl:32b",
+    "mode": "view_only",
+    "question": "Point A is at (x=18.9, y=3.9, z=1.50 m) and Point B is at (x=19.9, y=3.9, z=1.50 m) on the ground floor. With doors sealed closed, can you walk between A and B strictly inside the same interior room without crossing a wall or closed door? Answer YES or NO.",
+    "gold": "YES",
+    "pred": "YES",
+    "correct": true,
+    "num_tool_steps": 3,
+    "total_elapsed_s": 62.92,
+    "final_reason": "The top-down view shows a continuous space between the given coordinates without visible walls or doors obstructing the path.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_same_yes3_view_only_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "axon(azim=-90, elev=30)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_same_yes3_view_only_qwen2.5vl_32b/step_1_axon.png",
+        "thought": "The current axonometric view shows the exterior of the building and does not provide information about the interior room layout. To determine if points A and B are in the same interior room, I need to switch to a representation that reveals the interior topology."
+      },
+      {
+        "step": 2,
+        "label": "axon(azim=0, elev=85)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_same_yes3_view_only_qwen2.5vl_32b/step_2_axon.png",
+        "thought": "The current axonometric view from the side still does not provide clear information about the interior room layout. I need to switch to a representation that shows the interior floor plan to determine if points A and B are in the same room."
+      },
+      {
+        "step": 3,
+        "label": "axon(azim=0, elev=85)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_same_yes3_view_only_qwen2.5vl_32b/step_3_axon.png",
+        "thought": "The current top-down axonometric view shows the interior floor plan, but the scale and orientation make it difficult to precisely locate points A and B. I need to adjust the view to better align with the given coordinates."
+      }
+    ],
+    "task_id": "smi_same_yes3",
+    "building": "smiley"
+  },
+  {
+    "run_name": "ext_smi_same_yes4",
+    "model": "qwen2.5vl:32b",
+    "mode": "view_only",
+    "question": "Point A is at (x=49.0, y=3.9, z=1.50 m) and Point B is at (x=50.0, y=3.9, z=1.50 m) on the ground floor. With doors sealed closed, can you walk between A and B strictly inside the same interior room without crossing a wall or closed door? Answer YES or NO.",
+    "gold": "YES",
+    "pred": "YES",
+    "correct": true,
+    "num_tool_steps": 3,
+    "total_elapsed_s": 64.86,
+    "final_reason": "After examining multiple axonometric views, no walls or closed doors obstruct the path between points A and B on the ground floor.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_same_yes4_view_only_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "axon(azim=-90, elev=30)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_same_yes4_view_only_qwen2.5vl_32b/step_1_axon.png",
+        "thought": "The current axonometric view shows the exterior of the building and does not provide interior topology details. To determine if points A and B are in the same interior room, I need to switch to a representation that reveals the interior space and room boundaries."
+      },
+      {
+        "step": 2,
+        "label": "axon(azim=0, elev=30)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_same_yes4_view_only_qwen2.5vl_32b/step_2_axon.png",
+        "thought": "The current axonometric view from the side still does not provide clear interior topology details. I need to switch to a representation that reveals the interior space and room boundaries more clearly."
+      },
+      {
+        "step": 3,
+        "label": "axon(azim=90, elev=30)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_same_yes4_view_only_qwen2.5vl_32b/step_3_axon.png",
+        "thought": "The current axonometric view from the front still does not provide clear interior topology details. I need to switch to a representation that reveals the interior space and room boundaries more clearly."
+      }
+    ],
+    "task_id": "smi_same_yes4",
+    "building": "smiley"
+  },
+  {
+    "run_name": "ext_off_open_no",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_solid",
+    "question": "Point A is at (x=4.6, y=9.3, z=1.76 m) and Point B is at (x=-10.5, y=-3.0, z=1.76 m) on the ground floor. With interior doors OPEN, are A and B in the same connected interior without crossing a solid wall? Answer YES or NO.",
+    "gold": "NO",
+    "pred": "?",
+    "correct": false,
+    "num_tool_steps": 2,
+    "total_elapsed_s": 92.71,
+    "final_reason": "{\n  \"thought\": \"The plan view at z=-0.12m (Step 1) shows multiple open doors (orange) that connect different rooms on the ground floor. Points A and B are locat",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_off_open_no_cosr_solid_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "plan(z=-0.12)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_off_open_no_cosr_solid_qwen2.5vl_32b/step_1_plan.png",
+        "thought": "The axonometric view shows the overall structure but does not provide clear visibility of interior connections or door states. To determine if points A and B are in the same connected interior, I need to examine a horizontal plan view at the ground floor level (z=-0.12m) to see the layout of rooms and doors."
+      },
+      {
+        "step": 2,
+        "label": "section(x=0.00)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_off_open_no_cosr_solid_qwen2.5vl_32b/step_2_section.png",
+        "thought": "The plan view at z=-0.12m shows the ground floor layout with walls, doors, and windows. Point A is near the center of the building, and Point B is towards the left side. There are multiple doors (orange) that appear to be open, connecting different rooms. To confirm if A and B are in the same connected interior, I need to trace a path from A to B through the open doors without crossing solid walls. However, the current plan view does not provide enough detail to definitively trace the path. A vertical section view along the x-axis near the middle of the building might help clarify the connectivity."
+      }
+    ],
+    "task_id": "off_open_no",
+    "building": "office"
+  },
+  {
+    "run_name": "ext_off_sealed_no",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_solid",
+    "question": "Point A is at (x=4.6, y=9.3, z=1.76 m) and Point B is at (x=-10.5, y=-3.0, z=1.76 m) on the ground floor. With doors sealed closed, can you walk between A and B without crossing a solid wall or closed door? Answer YES or NO.",
+    "gold": "NO",
+    "pred": "YES",
+    "correct": false,
+    "num_tool_steps": 1,
+    "total_elapsed_s": 31.05,
+    "final_reason": "The plan view at z=-0.12m shows a clear path between points A and B without crossing any solid walls or doors.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_off_sealed_no_cosr_solid_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "plan(z=-0.12)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_off_sealed_no_cosr_solid_qwen2.5vl_32b/step_1_plan.png",
+        "thought": "(→ Final Answer: YES) The plan view at z=-0.12m shows the ground floor layout with walls and doors. Points A and B are marked on the"
+      }
+    ],
+    "task_id": "off_sealed_no",
+    "building": "office"
+  },
+  {
+    "run_name": "ext_off_same_yes1",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_solid",
+    "question": "Point A is at (x=4.6, y=9.3, z=1.76 m) and Point B is at (x=5.5, y=9.3, z=1.76 m) on the ground floor. With doors sealed closed, can you walk between A and B strictly inside the same interior room without crossing a wall or closed door? Answer YES or NO.",
+    "gold": "YES",
+    "pred": "YES",
+    "correct": true,
+    "num_tool_steps": 1,
+    "total_elapsed_s": 34.94,
+    "final_reason": "The plan view at the ground floor level shows that Points A and B are within the same interior room, and there are no walls or closed doors obstructing the path between them.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_off_same_yes1_cosr_solid_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "plan(z=-0.12)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_off_same_yes1_cosr_solid_qwen2.5vl_32b/step_1_plan.png",
+        "thought": "(→ Final Answer: YES) The plan view at z=-0.12m shows the ground floor layout. Points A and B are located at (x=4.6, y=9.3) and (x=5"
+      }
+    ],
+    "task_id": "off_same_yes1",
+    "building": "office"
+  },
+  {
+    "run_name": "ext_off_same_yes2",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_solid",
+    "question": "Point A is at (x=-10.5, y=-3.0, z=1.76 m) and Point B is at (x=-9.6, y=-3.0, z=1.76 m) on the ground floor. With interior doors OPEN, are A and B in the same connected interior without crossing a solid wall? Answer YES or NO.",
+    "gold": "YES",
+    "pred": "YES",
+    "correct": true,
+    "num_tool_steps": 1,
+    "total_elapsed_s": 36.95,
+    "final_reason": "The plan view at z=-0.12m shows an open door (W93) connecting the areas around points A and B, indicating they are in the same connected interior.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_off_same_yes2_cosr_solid_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "plan(z=-0.12)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_off_same_yes2_cosr_solid_qwen2.5vl_32b/step_1_plan.png",
+        "thought": "(→ Final Answer: YES) The plan view at z=-0.12m shows the ground floor layout with walls, doors, and windows. Points A and B are loc"
+      }
+    ],
+    "task_id": "off_same_yes2",
+    "building": "office"
+  },
+  {
+    "run_name": "ext_smi_cross_no1",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_solid",
+    "question": "Point A is at (x=56.6, y=3.9, z=1.50 m) and Point B is at (x=26.6, y=3.9, z=1.50 m) on the ground floor. With interior doors OPEN, are A and B in the same connected apartment unit without crossing a solid party wall? Answer YES or NO.",
+    "gold": "NO",
+    "pred": "YES",
+    "correct": false,
+    "num_tool_steps": 2,
+    "total_elapsed_s": 63.57,
+    "final_reason": "The ground floor plan (Step 1) shows no solid party walls between points A and B, and the first floor plan (Step 2) confirms no vertical partitions obstructing the connection. Doors are marked as open, allowing connectivity.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_cross_no1_cosr_solid_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "plan(z=2.53)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_cross_no1_cosr_solid_qwen2.5vl_32b/step_1_plan.png",
+        "thought": "The axonometric view shows the overall structure but does not provide enough detail about the interior layout and door positions. To determine if points A and B are in the same connected apartment unit without crossing a solid party wall, I need to examine horizontal cuts (plans) at the relevant floor levels."
+      },
+      {
+        "step": 2,
+        "label": "plan(z=5.23)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_cross_no1_cosr_solid_qwen2.5vl_32b/step_2_plan.png",
+        "thought": "(→ Final Answer: YES) The plan view at z=5.23m shows the first floor layout. There are no vertical partitions visible between the po"
+      }
+    ],
+    "task_id": "smi_cross_no1",
+    "building": "smiley"
+  },
+  {
+    "run_name": "ext_smi_cross_no2",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_solid",
+    "question": "Point A is at (x=18.9, y=3.9, z=1.50 m) and Point B is at (x=49.0, y=3.9, z=1.50 m) on the ground floor. With interior doors OPEN, are A and B in the same connected apartment unit without crossing a solid party wall? Answer YES or NO.",
+    "gold": "NO",
+    "pred": "YES",
+    "correct": false,
+    "num_tool_steps": 1,
+    "total_elapsed_s": 32.4,
+    "final_reason": "The plan view at z=-0.25 m shows a continuous path between points A and B through open doors without crossing a solid party wall.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_cross_no2_cosr_solid_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "plan(z=-0.25)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_cross_no2_cosr_solid_qwen2.5vl_32b/step_1_plan.png",
+        "thought": "(→ Final Answer: YES) The plan view at z=-0.25 m shows the ground floor layout. Points A and B are marked, and there are multiple do"
+      }
+    ],
+    "task_id": "smi_cross_no2",
+    "building": "smiley"
+  },
+  {
+    "run_name": "ext_smi_cross_no3",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_solid",
+    "question": "Point A is at (x=11.3, y=3.9, z=1.50 m) and Point B is at (x=41.4, y=3.9, z=1.50 m) on the ground floor. With interior doors OPEN, are A and B in the same connected apartment unit without crossing a solid party wall? Answer YES or NO.",
+    "gold": "NO",
+    "pred": "YES",
+    "correct": false,
+    "num_tool_steps": 1,
+    "total_elapsed_s": 36.96,
+    "final_reason": "In the plan view at z=1.50 m, there is a continuous path of open doors connecting point A to point B without crossing any solid party walls. This indicates that A and B are in the same connected apartment unit.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_cross_no3_cosr_solid_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "plan(z=1.50)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_cross_no3_cosr_solid_qwen2.5vl_32b/step_1_plan.png",
+        "thought": "(→ Final Answer: YES) The plan view at z=1.50 m shows the ground floor layout with points A and B marked. There are multiple doors ("
+      }
+    ],
+    "task_id": "smi_cross_no3",
+    "building": "smiley"
+  },
+  {
+    "run_name": "ext_smi_cross_no4",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_solid",
+    "question": "Point A is at (x=71.4, y=3.9, z=1.50 m) and Point B is at (x=4.1, y=3.9, z=1.50 m) on the ground floor. With doors sealed closed, can you walk between A and B inside the building without crossing a wall or closed door? Answer YES or NO.",
+    "gold": "NO",
+    "pred": "NO",
+    "correct": true,
+    "num_tool_steps": 1,
+    "total_elapsed_s": 28.72,
+    "final_reason": "The plan view shows doors along the path between A and B, and since doors are sealed closed, there is no continuous path without crossing walls or doors.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_cross_no4_cosr_solid_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "plan(z=-0.25)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_cross_no4_cosr_solid_qwen2.5vl_32b/step_1_plan.png",
+        "thought": "(→ Final Answer: NO) The plan view at z=-0.25m shows the ground floor layout. Points A and B are marked. There are multiple orange "
+      }
+    ],
+    "task_id": "smi_cross_no4",
+    "building": "smiley"
+  },
+  {
+    "run_name": "ext_smi_same_yes1",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_solid",
+    "question": "Point A is at (x=56.6, y=3.9, z=1.50 m) and Point B is at (x=57.6, y=3.9, z=1.50 m) on the ground floor. With interior doors OPEN, are A and B in the same connected interior without crossing a solid wall? Answer YES or NO.",
+    "gold": "YES",
+    "pred": "YES",
+    "correct": true,
+    "num_tool_steps": 1,
+    "total_elapsed_s": 32.29,
+    "final_reason": "Points A and B are in the same connected interior space on the ground floor, as seen in the plan view at z=-0.25m, with no solid walls obstructing the path between them.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_same_yes1_cosr_solid_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "plan(z=-0.25)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_same_yes1_cosr_solid_qwen2.5vl_32b/step_1_plan.png",
+        "thought": "(→ Final Answer: YES) The plan view at z=-0.25m shows the ground floor layout. Points A and B are marked, and they appear to be in t"
+      }
+    ],
+    "task_id": "smi_same_yes1",
+    "building": "smiley"
+  },
+  {
+    "run_name": "ext_smi_same_yes2",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_solid",
+    "question": "Point A is at (x=26.6, y=3.9, z=1.50 m) and Point B is at (x=27.6, y=3.9, z=1.50 m) on the ground floor. With interior doors OPEN, are A and B in the same connected interior without crossing a solid wall? Answer YES or NO.",
+    "gold": "YES",
+    "pred": "YES",
+    "correct": true,
+    "num_tool_steps": 1,
+    "total_elapsed_s": 28.36,
+    "final_reason": "Points A and B are in the same connected interior space on the ground floor without crossing any solid walls, as seen in the plan view.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_same_yes2_cosr_solid_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "plan(z=-0.25)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_same_yes2_cosr_solid_qwen2.5vl_32b/step_1_plan.png",
+        "thought": "(→ Final Answer: YES) The plan view at z=-0.25m shows the ground floor layout with walls, doors, and windows. Points A and B are mar"
+      }
+    ],
+    "task_id": "smi_same_yes2",
+    "building": "smiley"
+  },
+  {
+    "run_name": "ext_smi_same_yes3",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_solid",
+    "question": "Point A is at (x=18.9, y=3.9, z=1.50 m) and Point B is at (x=19.9, y=3.9, z=1.50 m) on the ground floor. With doors sealed closed, can you walk between A and B strictly inside the same interior room without crossing a wall or closed door? Answer YES or NO.",
+    "gold": "YES",
+    "pred": "YES",
+    "correct": true,
+    "num_tool_steps": 1,
+    "total_elapsed_s": 26.11,
+    "final_reason": "Points A and B are in the same interior space on the ground floor plan, with no walls or doors blocking the path between them.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_same_yes3_cosr_solid_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "plan(z=-0.25)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_same_yes3_cosr_solid_qwen2.5vl_32b/step_1_plan.png",
+        "thought": "(→ Final Answer: YES) The plan view shows the ground floor layout with walls and doors. Points A and B are marked, and they appear t"
+      }
+    ],
+    "task_id": "smi_same_yes3",
+    "building": "smiley"
+  },
+  {
+    "run_name": "ext_smi_same_yes4",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_solid",
+    "question": "Point A is at (x=49.0, y=3.9, z=1.50 m) and Point B is at (x=50.0, y=3.9, z=1.50 m) on the ground floor. With doors sealed closed, can you walk between A and B strictly inside the same interior room without crossing a wall or closed door? Answer YES or NO.",
+    "gold": "YES",
+    "pred": "NO",
+    "correct": false,
+    "num_tool_steps": 1,
+    "total_elapsed_s": 28.85,
+    "final_reason": "The plan view shows Point B is inside a room, but there are walls and doors blocking a continuous path to the implied location of Point A. Without crossing a wall or door, it is not possible to walk between A and B strictly inside the same interior room.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_same_yes4_cosr_solid_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "plan(z=-0.25)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_same_yes4_cosr_solid_qwen2.5vl_32b/step_1_plan.png",
+        "thought": "(→ Final Answer: NO) The plan view shows the ground floor layout with walls and doors. Point B is visible, but Point A is not label"
+      }
+    ],
+    "task_id": "smi_same_yes4",
+    "building": "smiley"
+  },
+  {
+    "run_name": "ext_off_open_no",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_full",
+    "question": "Point A is at (x=4.6, y=9.3, z=1.76 m) and Point B is at (x=-10.5, y=-3.0, z=1.76 m) on the ground floor. With interior doors OPEN, are A and B in the same connected interior without crossing a solid wall? Answer YES or NO.",
+    "gold": "NO",
+    "pred": "YES",
+    "correct": false,
+    "num_tool_steps": 1,
+    "total_elapsed_s": 42.07,
+    "final_reason": "The plan view at z=-0.12m shows a continuous path between points A and B without crossing any solid walls, indicating they are in the same connected interior.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_off_open_no_cosr_full_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "plan(z=-0.12)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_off_open_no_cosr_full_qwen2.5vl_32b/step_1_plan.png",
+        "thought": "(→ Final Answer: YES) The plan view at z=-0.12m shows the ground floor layout with walls and doors. Point A is near the center of th"
+      }
+    ],
+    "task_id": "off_open_no",
+    "building": "office"
+  },
+  {
+    "run_name": "ext_off_sealed_no",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_full",
+    "question": "Point A is at (x=4.6, y=9.3, z=1.76 m) and Point B is at (x=-10.5, y=-3.0, z=1.76 m) on the ground floor. With doors sealed closed, can you walk between A and B without crossing a solid wall or closed door? Answer YES or NO.",
+    "gold": "NO",
+    "pred": "?",
+    "correct": false,
+    "num_tool_steps": 2,
+    "total_elapsed_s": 73.99,
+    "final_reason": "{\n  \"thought\": \"The vertical section cut along the x-axis at x=0.00m shows the interior layout of the building from the basement to the roof. At the ground floo",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_off_sealed_no_cosr_full_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "void_plan(z=-0.12, sealed=True)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_off_sealed_no_cosr_full_qwen2.5vl_32b/step_1_void_plan.png",
+        "thought": "To determine if there is a walkable path between points A and B on the ground floor without crossing solid walls or closed doors, I need to examine the floor plan at the ground floor level (z=-0.12m). The axonometric view does not provide enough detail about the interior layout, especially regarding doors and walls."
+      },
+      {
+        "step": 3,
+        "label": "section(x=0.00)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_off_sealed_no_cosr_full_qwen2.5vl_32b/step_3_section.png",
+        "thought": "The previous action was invalid, so I need to re-evaluate the approach. Since the pure void plan at the ground floor level (z=-0.12m) did not provide sufficient evidence to determine connectivity between points A and B, I should try a different representation. A vertical section cut along the x-axis at the midpoint between A and B might help visualize the connection more clearly."
+      }
+    ],
+    "task_id": "off_sealed_no",
+    "building": "office"
+  },
+  {
+    "run_name": "ext_off_same_yes1",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_full",
+    "question": "Point A is at (x=4.6, y=9.3, z=1.76 m) and Point B is at (x=5.5, y=9.3, z=1.76 m) on the ground floor. With doors sealed closed, can you walk between A and B strictly inside the same interior room without crossing a wall or closed door? Answer YES or NO.",
+    "gold": "YES",
+    "pred": "YES",
+    "correct": true,
+    "num_tool_steps": 1,
+    "total_elapsed_s": 34.82,
+    "final_reason": "The void plan at the ground floor level shows a continuous interior space (teal) connecting points A and B without any obstructions from walls or sealed doors.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_off_same_yes1_cosr_full_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "void_plan(z=-0.12, sealed=True)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_off_same_yes1_cosr_full_qwen2.5vl_32b/step_1_void_plan.png",
+        "thought": "(→ Final Answer: YES) The void plan at the ground floor level shows the interior spaces with walls and sealed doors. Points A and B "
+      }
+    ],
+    "task_id": "off_same_yes1",
+    "building": "office"
+  },
+  {
+    "run_name": "ext_off_same_yes2",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_full",
+    "question": "Point A is at (x=-10.5, y=-3.0, z=1.76 m) and Point B is at (x=-9.6, y=-3.0, z=1.76 m) on the ground floor. With interior doors OPEN, are A and B in the same connected interior without crossing a solid wall? Answer YES or NO.",
+    "gold": "YES",
+    "pred": "YES",
+    "correct": true,
+    "num_tool_steps": 1,
+    "total_elapsed_s": 33.96,
+    "final_reason": "The plan view at z=-0.12m shows an open door (W93) connecting the spaces containing points A and B, indicating they are in the same connected interior without crossing a solid wall.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_off_same_yes2_cosr_full_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "plan(z=-0.12)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_off_same_yes2_cosr_full_qwen2.5vl_32b/step_1_plan.png",
+        "thought": "(→ Final Answer: YES) The plan view at z=-0.12m shows the ground floor layout with walls and doors. Points A and B are located near "
+      }
+    ],
+    "task_id": "off_same_yes2",
+    "building": "office"
+  },
+  {
+    "run_name": "ext_smi_cross_no1",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_full",
+    "question": "Point A is at (x=56.6, y=3.9, z=1.50 m) and Point B is at (x=26.6, y=3.9, z=1.50 m) on the ground floor. With interior doors OPEN, are A and B in the same connected apartment unit without crossing a solid party wall? Answer YES or NO.",
+    "gold": "NO",
+    "pred": "YES",
+    "correct": false,
+    "num_tool_steps": 2,
+    "total_elapsed_s": 59.0,
+    "final_reason": "The pure void plan at z=-0.25 m with doors open shows that points A and B are connected through open doorways without crossing any solid party walls, indicating they are in the same connected apartment unit.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_cross_no1_cosr_full_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "plan(z=-0.25)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_cross_no1_cosr_full_qwen2.5vl_32b/step_1_plan.png",
+        "thought": "The axonometric view shows the overall building structure but does not provide enough detail about the interior layout or the connectivity between points A and B. To determine if A and B are in the same connected apartment unit without crossing a solid party wall, I need to examine a horizontal plan view at the ground floor level."
+      },
+      {
+        "step": 2,
+        "label": "void_plan(z=-0.25, sealed=False)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_cross_no1_cosr_full_qwen2.5vl_32b/step_2_void_plan.png",
+        "thought": "(→ Final Answer: YES) The pure void plan at z=-0.25 m with doors open shows the interior air spaces in teal. Points A and B are conn"
+      }
+    ],
+    "task_id": "smi_cross_no1",
+    "building": "smiley"
+  },
+  {
+    "run_name": "ext_smi_cross_no2",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_full",
+    "question": "Point A is at (x=18.9, y=3.9, z=1.50 m) and Point B is at (x=49.0, y=3.9, z=1.50 m) on the ground floor. With interior doors OPEN, are A and B in the same connected apartment unit without crossing a solid party wall? Answer YES or NO.",
+    "gold": "NO",
+    "pred": "YES",
+    "correct": false,
+    "num_tool_steps": 1,
+    "total_elapsed_s": 33.03,
+    "final_reason": "The plan view at z=-0.25 m shows a continuous path between points A and B with open doors, indicating they are in the same connected apartment unit.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_cross_no2_cosr_full_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "plan(z=-0.25)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_cross_no2_cosr_full_qwen2.5vl_32b/step_1_plan.png",
+        "thought": "(→ Final Answer: YES) The plan view at z=-0.25 m shows the ground floor layout. Points A and B are marked, and there are multiple or"
+      }
+    ],
+    "task_id": "smi_cross_no2",
+    "building": "smiley"
+  },
+  {
+    "run_name": "ext_smi_cross_no3",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_full",
+    "question": "Point A is at (x=11.3, y=3.9, z=1.50 m) and Point B is at (x=41.4, y=3.9, z=1.50 m) on the ground floor. With interior doors OPEN, are A and B in the same connected apartment unit without crossing a solid party wall? Answer YES or NO.",
+    "gold": "NO",
+    "pred": "YES",
+    "correct": false,
+    "num_tool_steps": 1,
+    "total_elapsed_s": 32.39,
+    "final_reason": "The plan view at z=-0.25 m shows a continuous path between points A and B through open doors without crossing a solid party wall.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_cross_no3_cosr_full_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "plan(z=-0.25)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_cross_no3_cosr_full_qwen2.5vl_32b/step_1_plan.png",
+        "thought": "(→ Final Answer: YES) The plan view at z=-0.25 m shows the ground floor layout. Points A and B are marked, and there are multiple do"
+      }
+    ],
+    "task_id": "smi_cross_no3",
+    "building": "smiley"
+  },
+  {
+    "run_name": "ext_smi_cross_no4",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_full",
+    "question": "Point A is at (x=71.4, y=3.9, z=1.50 m) and Point B is at (x=4.1, y=3.9, z=1.50 m) on the ground floor. With doors sealed closed, can you walk between A and B inside the building without crossing a wall or closed door? Answer YES or NO.",
+    "gold": "NO",
+    "pred": "NO",
+    "correct": true,
+    "num_tool_steps": 2,
+    "total_elapsed_s": 49.04,
+    "final_reason": "The void plan at z=-0.25m with sealed doors shows no continuous interior space connecting points A and B.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_cross_no4_cosr_full_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "plan(z=-0.25)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_cross_no4_cosr_full_qwen2.5vl_32b/step_1_plan.png",
+        "thought": "The axonometric view shows the overall shape and structure of the building but does not provide clear interior details or floor plans. To determine if there is a continuous path between points A and B on the ground floor, I need to examine a horizontal cut (plan view) at the ground floor level."
+      },
+      {
+        "step": 2,
+        "label": "void_plan(z=-0.25, sealed=True)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_cross_no4_cosr_full_qwen2.5vl_32b/step_2_void_plan.png",
+        "thought": "(→ Final Answer: NO) The void plan with sealed doors shows the interior air spaces in teal. Points A and B are marked, and there is"
+      }
+    ],
+    "task_id": "smi_cross_no4",
+    "building": "smiley"
+  },
+  {
+    "run_name": "ext_smi_same_yes1",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_full",
+    "question": "Point A is at (x=56.6, y=3.9, z=1.50 m) and Point B is at (x=57.6, y=3.9, z=1.50 m) on the ground floor. With interior doors OPEN, are A and B in the same connected interior without crossing a solid wall? Answer YES or NO.",
+    "gold": "YES",
+    "pred": "YES",
+    "correct": true,
+    "num_tool_steps": 2,
+    "total_elapsed_s": 57.48,
+    "final_reason": "The void plan with doors open (Step 2) shows that the interior air spaces are connected, and both points A and B are within the same teal area, indicating they are in the same connected interior space without crossing a solid wall.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_same_yes1_cosr_full_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "plan(z=-0.25)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_same_yes1_cosr_full_qwen2.5vl_32b/step_1_plan.png",
+        "thought": "The axonometric view shows the overall shape and structure of the building but does not provide enough detail about the interior layout or the connectivity between points A and B. To determine if A and B are in the same connected interior space, I need to examine a horizontal plan view at the ground floor level (z=-0.25m)."
+      },
+      {
+        "step": 2,
+        "label": "void_plan(z=-0.25, sealed=False)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_same_yes1_cosr_full_qwen2.5vl_32b/step_2_void_plan.png",
+        "thought": "(→ Final Answer: YES) The void plan with doors open shows the interior air spaces in teal, with dark areas representing solid walls."
+      }
+    ],
+    "task_id": "smi_same_yes1",
+    "building": "smiley"
+  },
+  {
+    "run_name": "ext_smi_same_yes2",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_full",
+    "question": "Point A is at (x=26.6, y=3.9, z=1.50 m) and Point B is at (x=27.6, y=3.9, z=1.50 m) on the ground floor. With interior doors OPEN, are A and B in the same connected interior without crossing a solid wall? Answer YES or NO.",
+    "gold": "YES",
+    "pred": "YES",
+    "correct": true,
+    "num_tool_steps": 1,
+    "total_elapsed_s": 32.9,
+    "final_reason": "Points A and B are in the same connected interior space on the ground floor without crossing any solid walls, as seen in the plan view at z=-0.25 m.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_same_yes2_cosr_full_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "plan(z=-0.25)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_same_yes2_cosr_full_qwen2.5vl_32b/step_1_plan.png",
+        "thought": "(→ Final Answer: YES) The plan view at z=-0.25 m shows the ground floor layout with walls, doors, and windows. Points A and B are ma"
+      }
+    ],
+    "task_id": "smi_same_yes2",
+    "building": "smiley"
+  },
+  {
+    "run_name": "ext_smi_same_yes3",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_full",
+    "question": "Point A is at (x=18.9, y=3.9, z=1.50 m) and Point B is at (x=19.9, y=3.9, z=1.50 m) on the ground floor. With doors sealed closed, can you walk between A and B strictly inside the same interior room without crossing a wall or closed door? Answer YES or NO.",
+    "gold": "YES",
+    "pred": "YES",
+    "correct": true,
+    "num_tool_steps": 1,
+    "total_elapsed_s": 32.71,
+    "final_reason": "Points A and B are in the same teal-colored area on the void plan, indicating they are in the same interior room without any walls or closed doors blocking the path between them.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_same_yes3_cosr_full_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "void_plan(z=-0.25, sealed=True)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_same_yes3_cosr_full_qwen2.5vl_32b/step_1_void_plan.png",
+        "thought": "(→ Final Answer: YES) The pure void plan at Z=-0.25m shows the ground floor with doors sealed closed. Points A and B are marked, and"
+      }
+    ],
+    "task_id": "smi_same_yes3",
+    "building": "smiley"
+  },
+  {
+    "run_name": "ext_smi_same_yes4",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_full",
+    "question": "Point A is at (x=49.0, y=3.9, z=1.50 m) and Point B is at (x=50.0, y=3.9, z=1.50 m) on the ground floor. With doors sealed closed, can you walk between A and B strictly inside the same interior room without crossing a wall or closed door? Answer YES or NO.",
+    "gold": "YES",
+    "pred": "YES",
+    "correct": true,
+    "num_tool_steps": 1,
+    "total_elapsed_s": 29.15,
+    "final_reason": "Points A and B are in the same teal-colored area on the void plan, indicating they are in the same interior room without crossing any walls or doors.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_same_yes4_cosr_full_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "void_plan(z=-0.25, sealed=True)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_same_yes4_cosr_full_qwen2.5vl_32b/step_1_void_plan.png",
+        "thought": "(→ Final Answer: YES) The pure void plan at Z=-0.25m shows the ground floor with sealed doors. Points A and B are marked and appear "
+      }
+    ],
+    "task_id": "smi_same_yes4",
+    "building": "smiley"
+  },
+  {
+    "run_name": "ext_off_open_no",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_labeled",
+    "question": "Point A is at (x=4.6, y=9.3, z=1.76 m) and Point B is at (x=-10.5, y=-3.0, z=1.76 m) on the ground floor. With interior doors OPEN, are A and B in the same connected interior without crossing a solid wall? Answer YES or NO.",
+    "gold": "NO",
+    "pred": "YES",
+    "correct": false,
+    "num_tool_steps": 1,
+    "total_elapsed_s": 39.77,
+    "final_reason": "The plan view at z=-0.12m shows a continuous path from Point A to Point B without crossing any solid walls, indicating they are in the same connected interior.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_off_open_no_cosr_labeled_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "plan(z=-0.12)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_off_open_no_cosr_labeled_qwen2.5vl_32b/step_1_plan.png",
+        "thought": "(→ Final Answer: YES) The plan view at z=-0.12m shows the ground floor layout with walls, doors, and windows. Points A and B are mar"
+      }
+    ],
+    "task_id": "off_open_no",
+    "building": "office"
+  },
+  {
+    "run_name": "ext_off_sealed_no",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_labeled",
+    "question": "Point A is at (x=4.6, y=9.3, z=1.76 m) and Point B is at (x=-10.5, y=-3.0, z=1.76 m) on the ground floor. With doors sealed closed, can you walk between A and B without crossing a solid wall or closed door? Answer YES or NO.",
+    "gold": "NO",
+    "pred": "YES",
+    "correct": false,
+    "num_tool_steps": 1,
+    "total_elapsed_s": 32.04,
+    "final_reason": "The plan view at z=-0.12m shows a clear path between points A and B without crossing any solid walls or doors.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_off_sealed_no_cosr_labeled_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "plan(z=-0.12)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_off_sealed_no_cosr_labeled_qwen2.5vl_32b/step_1_plan.png",
+        "thought": "(→ Final Answer: YES) The plan view at z=-0.12m shows the ground floor layout with walls and doors. Points A and B are marked on the"
+      }
+    ],
+    "task_id": "off_sealed_no",
+    "building": "office"
+  },
+  {
+    "run_name": "ext_off_same_yes1",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_labeled",
+    "question": "Point A is at (x=4.6, y=9.3, z=1.76 m) and Point B is at (x=5.5, y=9.3, z=1.76 m) on the ground floor. With doors sealed closed, can you walk between A and B strictly inside the same interior room without crossing a wall or closed door? Answer YES or NO.",
+    "gold": "YES",
+    "pred": "YES",
+    "correct": true,
+    "num_tool_steps": 1,
+    "total_elapsed_s": 33.7,
+    "final_reason": "Points A and B are in the same room on the ground floor, as indicated by the plan view at z=-0.12m. There are no walls or doors obstructing the path between them.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_off_same_yes1_cosr_labeled_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "plan(z=-0.12)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_off_same_yes1_cosr_labeled_qwen2.5vl_32b/step_1_plan.png",
+        "thought": "(→ Final Answer: YES) The plan view at z=-0.12m shows the ground floor layout. Points A and B are located at (x=4.6, y=9.3) and (x=5"
+      }
+    ],
+    "task_id": "off_same_yes1",
+    "building": "office"
+  },
+  {
+    "run_name": "ext_off_same_yes2",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_labeled",
+    "question": "Point A is at (x=-10.5, y=-3.0, z=1.76 m) and Point B is at (x=-9.6, y=-3.0, z=1.76 m) on the ground floor. With interior doors OPEN, are A and B in the same connected interior without crossing a solid wall? Answer YES or NO.",
+    "gold": "YES",
+    "pred": "YES",
+    "correct": true,
+    "num_tool_steps": 1,
+    "total_elapsed_s": 32.4,
+    "final_reason": "The plan view at z=-0.12m shows that points A and B are separated by an open door (W93), indicating they are in the same connected interior.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_off_same_yes2_cosr_labeled_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "plan(z=-0.12)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_off_same_yes2_cosr_labeled_qwen2.5vl_32b/step_1_plan.png",
+        "thought": "(→ Final Answer: YES) The plan view at z=-0.12m shows the ground floor layout with walls, doors, and windows. Points A and B are loc"
+      }
+    ],
+    "task_id": "off_same_yes2",
+    "building": "office"
+  },
+  {
+    "run_name": "ext_smi_cross_no1",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_labeled",
+    "question": "Point A is at (x=56.6, y=3.9, z=1.50 m) and Point B is at (x=26.6, y=3.9, z=1.50 m) on the ground floor. With interior doors OPEN, are A and B in the same connected apartment unit without crossing a solid party wall? Answer YES or NO.",
+    "gold": "NO",
+    "pred": "NO",
+    "correct": true,
+    "num_tool_steps": 2,
+    "total_elapsed_s": 61.63,
+    "final_reason": "Points A and B are in different colored regions in the void plan, indicating they are not connected without crossing a solid party wall.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_cross_no1_cosr_labeled_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "plan(z=1.50)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_cross_no1_cosr_labeled_qwen2.5vl_32b/step_1_plan.png",
+        "thought": "The axonometric view shows the overall structure but does not provide enough detail about the interior layout or the connectivity between points A and B. To determine if A and B are in the same connected apartment unit, I need to examine a horizontal plan view at the ground floor level (z=1.50m)."
+      },
+      {
+        "step": 2,
+        "label": "void_plan(z=1.50, sealed=False)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_cross_no1_cosr_labeled_qwen2.5vl_32b/step_2_void_plan.png",
+        "thought": "(→ Final Answer: NO) The void plan at z=1.50m with doors open shows distinct colors for different connected regions. Points A and B"
+      }
+    ],
+    "task_id": "smi_cross_no1",
+    "building": "smiley"
+  },
+  {
+    "run_name": "ext_smi_cross_no2",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_labeled",
+    "question": "Point A is at (x=18.9, y=3.9, z=1.50 m) and Point B is at (x=49.0, y=3.9, z=1.50 m) on the ground floor. With interior doors OPEN, are A and B in the same connected apartment unit without crossing a solid party wall? Answer YES or NO.",
+    "gold": "NO",
+    "pred": "NO",
+    "correct": true,
+    "num_tool_steps": 2,
+    "total_elapsed_s": 52.6,
+    "final_reason": "The void plan at z=-0.25 m with doors open shows that points A and B are in different colored regions, indicating they are separated by solid party walls and not in the same connected apartment unit.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_cross_no2_cosr_labeled_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "plan(z=-0.25)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_cross_no2_cosr_labeled_qwen2.5vl_32b/step_1_plan.png",
+        "thought": "The axonometric view shows the overall structure but does not provide enough detail about the interior layout or the connectivity between points A and B. To determine if A and B are in the same connected apartment unit, I need to examine a horizontal plan view at the ground floor level."
+      },
+      {
+        "step": 2,
+        "label": "void_plan(z=-0.25, sealed=False)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_cross_no2_cosr_labeled_qwen2.5vl_32b/step_2_void_plan.png",
+        "thought": "(→ Final Answer: NO) The void plan at z=-0.25 m with doors open shows that points A and B are in regions labeled with different col"
+      }
+    ],
+    "task_id": "smi_cross_no2",
+    "building": "smiley"
+  },
+  {
+    "run_name": "ext_smi_cross_no3",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_labeled",
+    "question": "Point A is at (x=11.3, y=3.9, z=1.50 m) and Point B is at (x=41.4, y=3.9, z=1.50 m) on the ground floor. With interior doors OPEN, are A and B in the same connected apartment unit without crossing a solid party wall? Answer YES or NO.",
+    "gold": "NO",
+    "pred": "YES",
+    "correct": false,
+    "num_tool_steps": 2,
+    "total_elapsed_s": 51.81,
+    "final_reason": "Points A and B are in the same colored region in the void plan, indicating they are in the same connected apartment unit without crossing a solid party wall.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_cross_no3_cosr_labeled_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "plan(z=-0.25)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_cross_no3_cosr_labeled_qwen2.5vl_32b/step_1_plan.png",
+        "thought": "The axonometric view shows the overall structure but does not provide enough detail about the interior layout or the connectivity between points A and B. To determine if A and B are in the same connected apartment unit, I need to examine a horizontal plan view at the ground floor level."
+      },
+      {
+        "step": 2,
+        "label": "void_plan(z=-0.25, sealed=False)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_cross_no3_cosr_labeled_qwen2.5vl_32b/step_2_void_plan.png",
+        "thought": "(→ Final Answer: YES) The symbolic-assisted void plan at z=-0.25 m with doors open shows that points A and B are in regions labeled "
+      }
+    ],
+    "task_id": "smi_cross_no3",
+    "building": "smiley"
+  },
+  {
+    "run_name": "ext_smi_cross_no4",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_labeled",
+    "question": "Point A is at (x=71.4, y=3.9, z=1.50 m) and Point B is at (x=4.1, y=3.9, z=1.50 m) on the ground floor. With doors sealed closed, can you walk between A and B inside the building without crossing a wall or closed door? Answer YES or NO.",
+    "gold": "NO",
+    "pred": "NO",
+    "correct": true,
+    "num_tool_steps": 1,
+    "total_elapsed_s": 34.85,
+    "final_reason": "The plan view at z=-0.25 m shows that there are sealed doors and walls between points A and B, blocking any continuous path.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_cross_no4_cosr_labeled_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "plan(z=-0.25)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_cross_no4_cosr_labeled_qwen2.5vl_32b/step_1_plan.png",
+        "thought": "(→ Final Answer: NO) The plan view at z=-0.25 m shows the ground floor layout with walls and doors. Points A and B are marked, and "
+      }
+    ],
+    "task_id": "smi_cross_no4",
+    "building": "smiley"
+  },
+  {
+    "run_name": "ext_smi_same_yes1",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_labeled",
+    "question": "Point A is at (x=56.6, y=3.9, z=1.50 m) and Point B is at (x=57.6, y=3.9, z=1.50 m) on the ground floor. With interior doors OPEN, are A and B in the same connected interior without crossing a solid wall? Answer YES or NO.",
+    "gold": "YES",
+    "pred": "YES",
+    "correct": true,
+    "num_tool_steps": 2,
+    "total_elapsed_s": 57.55,
+    "final_reason": "The void analysis at z=-0.25 m shows that Point B is in the yellow region, and based on the coordinates, Point A should also be in the same yellow region, indicating they are in the same connected interior.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_same_yes1_cosr_labeled_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "plan(z=-0.25)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_same_yes1_cosr_labeled_qwen2.5vl_32b/step_1_plan.png",
+        "thought": "The axonometric view shows the exterior of the building but does not provide enough information about the interior topology, especially regarding the connectivity of points A and B on the ground floor. To determine if A and B are in the same connected interior, I need to examine a horizontal cut (plan) at the ground floor level."
+      },
+      {
+        "step": 2,
+        "label": "void_plan(z=-0.25, sealed=False)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_same_yes1_cosr_labeled_qwen2.5vl_32b/step_2_void_plan.png",
+        "thought": "(→ Final Answer: YES) The void analysis at z=-0.25 m with interior doors open shows distinct regions in different colors. Point B is"
+      }
+    ],
+    "task_id": "smi_same_yes1",
+    "building": "smiley"
+  },
+  {
+    "run_name": "ext_smi_same_yes2",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_labeled",
+    "question": "Point A is at (x=26.6, y=3.9, z=1.50 m) and Point B is at (x=27.6, y=3.9, z=1.50 m) on the ground floor. With interior doors OPEN, are A and B in the same connected interior without crossing a solid wall? Answer YES or NO.",
+    "gold": "YES",
+    "pred": "YES",
+    "correct": true,
+    "num_tool_steps": 1,
+    "total_elapsed_s": 33.44,
+    "final_reason": "In the plan view at z=-0.25 m, points A and B are in the same connected interior space without crossing any solid walls. The doors are open, allowing connectivity.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_same_yes2_cosr_labeled_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "plan(z=-0.25)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_same_yes2_cosr_labeled_qwen2.5vl_32b/step_1_plan.png",
+        "thought": "(→ Final Answer: YES) The plan view at z=-0.25 m shows the ground floor layout with walls, doors, and windows. Points A and B are ma"
+      }
+    ],
+    "task_id": "smi_same_yes2",
+    "building": "smiley"
+  },
+  {
+    "run_name": "ext_smi_same_yes3",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_labeled",
+    "question": "Point A is at (x=18.9, y=3.9, z=1.50 m) and Point B is at (x=19.9, y=3.9, z=1.50 m) on the ground floor. With doors sealed closed, can you walk between A and B strictly inside the same interior room without crossing a wall or closed door? Answer YES or NO.",
+    "gold": "YES",
+    "pred": "YES",
+    "correct": true,
+    "num_tool_steps": 2,
+    "total_elapsed_s": 49.0,
+    "final_reason": "Points A and B are in the same colored region in the void plan, indicating they are in the same connected space without any walls or sealed doors obstructing the path.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_same_yes3_cosr_labeled_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "plan(z=-0.25)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_same_yes3_cosr_labeled_qwen2.5vl_32b/step_1_plan.png",
+        "thought": "The axonometric view shows the overall shape and structure of the building but does not provide clear interior details or connectivity between points A and B. To determine if points A and B are in the same interior room, I need to examine a horizontal plan view at the ground floor level."
+      },
+      {
+        "step": 2,
+        "label": "void_plan(z=-0.25, sealed=True)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_same_yes3_cosr_labeled_qwen2.5vl_32b/step_2_void_plan.png",
+        "thought": "(→ Final Answer: YES) The symbolic-assisted void plan at z=-0.25 m with sealed doors shows that points A and B are in the same color"
+      }
+    ],
+    "task_id": "smi_same_yes3",
+    "building": "smiley"
+  },
+  {
+    "run_name": "ext_smi_same_yes4",
+    "model": "qwen2.5vl:32b",
+    "mode": "cosr_labeled",
+    "question": "Point A is at (x=49.0, y=3.9, z=1.50 m) and Point B is at (x=50.0, y=3.9, z=1.50 m) on the ground floor. With doors sealed closed, can you walk between A and B strictly inside the same interior room without crossing a wall or closed door? Answer YES or NO.",
+    "gold": "YES",
+    "pred": "YES",
+    "correct": true,
+    "num_tool_steps": 2,
+    "total_elapsed_s": 52.82,
+    "final_reason": "The plan view (Step 1) and the vertical section (Step 2) together show that points A and B are in the same interior room without any walls or closed doors obstructing the path between them.",
+    "steps": [
+      {
+        "step": 0,
+        "label": "Initial Exterior View",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_same_yes4_cosr_labeled_qwen2.5vl_32b/step_0_axon.png",
+        "thought": "Starting observation (occluded exterior solid massing)."
+      },
+      {
+        "step": 1,
+        "label": "plan(z=-0.25)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_same_yes4_cosr_labeled_qwen2.5vl_32b/step_1_plan.png",
+        "thought": "The axonometric view shows the overall shape and structure of the building but does not provide clear interior details or connectivity between points A and B. To determine if points A and B are in the same interior room, I need to examine a horizontal cut (plan) at the ground floor level."
+      },
+      {
+        "step": 2,
+        "label": "section(x=49.00)",
+        "image": "/home/liudeli/Documents/Paper/Cotvlm/outputs/cosr_traces/ext_smi_same_yes4_cosr_labeled_qwen2.5vl_32b/step_2_section.png",
+        "thought": "(→ Final Answer: YES) The vertical section at x=49.0m shows the interior layout along the x-axis. Point B is visible, and the sectio"
+      }
+    ],
+    "task_id": "smi_same_yes4",
+    "building": "smiley"
+  }
+]
